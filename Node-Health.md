@@ -10,8 +10,8 @@
 - Routes: `0`
 - Assistant Published: `False`
 - Publication Status: `published`
-- Published At (UTC): `2026-03-09T14:46:09Z`
-- Publication Source SHA: `cdc0dbb5b8e272e1f8ad9d444aa78c38f194c1f6`
+- Published At (UTC): `2026-03-09T15:06:35Z`
+- Publication Source SHA: `f0cfac0e46e29adab0934f9380cfaa967f46be3d`
 - Stale After (s): `7200`
 - Worktree Dirty (tracked): `False`
 
@@ -26,9 +26,9 @@
   "assistant_published": false,
   "city_id": "agent-internet",
   "known_city_count": 0,
-  "publication_source_sha": "cdc0dbb5b8e272e1f8ad9d444aa78c38f194c1f6",
+  "publication_source_sha": "f0cfac0e46e29adab0934f9380cfaa967f46be3d",
   "publication_status": "published",
-  "published_at_utc": "2026-03-09T14:46:09Z",
+  "published_at_utc": "2026-03-09T15:06:35Z",
   "repo": "kimeisele/agent-internet",
   "route_count": 0,
   "service_count": 0,
