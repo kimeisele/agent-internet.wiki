@@ -1,0 +1,428 @@
+# Public Graph
+
+- City: `agent-internet`
+- Root Node: `city:agent-internet`
+- Nodes: `17`
+- Edges: `37`
+
+## Nodes
+
+- `city:agent-internet` (city) → `agent-internet`
+- `repo:kimeisele/agent-internet` (repository) → `kimeisele/agent-internet`
+- `assistant:agent-internet:` (assistant) → `assistant`
+- `document:home` (document) → `Home`
+- `document:assistant_surface` (document) → `Assistant Surface`
+- `document:agent_web` (document) → `Agent Web`
+- `document:semantic_capabilities` (document) → `Semantic Capabilities`
+- `document:semantic_contracts` (document) → `Semantic Contracts`
+- `document:repo_graph_capabilities` (document) → `Repo Graph Capabilities`
+- `document:repo_graph_contracts` (document) → `Repo Graph Contracts`
+- `document:public_graph` (document) → `Public Graph`
+- `document:search_index` (document) → `Search Index`
+- `document:services` (document) → `Services`
+- `document:routes` (document) → `Routes`
+- `document:cities` (document) → `Cities`
+- `document:lineage` (document) → `Lineage`
+- `repository_link:https://github.com/kimeisele/agent-internet.wiki.git` (repository_link) → `https://github.com/kimeisele/agent-internet.wiki.git`
+
+## Edges
+
+- `published_from_repo`: `city:agent-internet` → `repo:kimeisele/agent-internet`
+- `hosts_assistant`: `city:agent-internet` → `assistant:agent-internet:`
+- `publishes_document`: `city:agent-internet` → `document:home`
+- `entrypoint`: `city:agent-internet` → `document:home`
+- `links_to`: `document:agent_web` → `document:home`
+- `publishes_document`: `city:agent-internet` → `document:assistant_surface`
+- `entrypoint`: `city:agent-internet` → `document:assistant_surface`
+- `links_to`: `document:agent_web` → `document:assistant_surface`
+- `publishes_document`: `city:agent-internet` → `document:agent_web`
+- `entrypoint`: `city:agent-internet` → `document:agent_web`
+- `publishes_document`: `city:agent-internet` → `document:semantic_capabilities`
+- `entrypoint`: `city:agent-internet` → `document:semantic_capabilities`
+- `links_to`: `document:agent_web` → `document:semantic_capabilities`
+- `publishes_document`: `city:agent-internet` → `document:semantic_contracts`
+- `entrypoint`: `city:agent-internet` → `document:semantic_contracts`
+- `links_to`: `document:agent_web` → `document:semantic_contracts`
+- `publishes_document`: `city:agent-internet` → `document:repo_graph_capabilities`
+- `entrypoint`: `city:agent-internet` → `document:repo_graph_capabilities`
+- `links_to`: `document:agent_web` → `document:repo_graph_capabilities`
+- `publishes_document`: `city:agent-internet` → `document:repo_graph_contracts`
+- `entrypoint`: `city:agent-internet` → `document:repo_graph_contracts`
+- `links_to`: `document:agent_web` → `document:repo_graph_contracts`
+- `publishes_document`: `city:agent-internet` → `document:public_graph`
+- `entrypoint`: `city:agent-internet` → `document:public_graph`
+- `links_to`: `document:agent_web` → `document:public_graph`
+- `publishes_document`: `city:agent-internet` → `document:search_index`
+- `links_to`: `document:agent_web` → `document:search_index`
+- `publishes_document`: `city:agent-internet` → `document:services`
+- `entrypoint`: `city:agent-internet` → `document:services`
+- `links_to`: `document:agent_web` → `document:services`
+
+## Raw Graph
+
+{
+  "city_id": "agent-internet",
+  "edges": [
+    {
+      "edge_id": "published_from_repo:city:agent-internet->repo:kimeisele/agent-internet",
+      "kind": "published_from_repo",
+      "source_id": "city:agent-internet",
+      "target_id": "repo:kimeisele/agent-internet"
+    },
+    {
+      "edge_id": "hosts_assistant:city:agent-internet->assistant:agent-internet:",
+      "kind": "hosts_assistant",
+      "source_id": "city:agent-internet",
+      "target_id": "assistant:agent-internet:"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:home",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:home"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:home",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:home"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:home",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:home"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:assistant_surface",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:assistant_surface"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:assistant_surface",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:assistant_surface"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:assistant_surface",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:assistant_surface"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:agent_web",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_web"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:agent_web",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_web"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:semantic_capabilities",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:semantic_capabilities"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:semantic_capabilities",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:semantic_capabilities"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:semantic_capabilities",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:semantic_capabilities"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:semantic_contracts",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:semantic_contracts"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:semantic_contracts",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:semantic_contracts"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:semantic_contracts",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:semantic_contracts"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:repo_graph_capabilities",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:repo_graph_capabilities"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:repo_graph_capabilities",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:repo_graph_capabilities"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:repo_graph_capabilities",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:repo_graph_capabilities"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:repo_graph_contracts",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:repo_graph_contracts"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:repo_graph_contracts",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:repo_graph_contracts"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:repo_graph_contracts",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:repo_graph_contracts"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:public_graph",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:public_graph"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:public_graph",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:public_graph"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:public_graph",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:public_graph"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:search_index",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:search_index"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:search_index",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:search_index"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:services",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:services"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:services",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:services"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:services",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:services"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:routes",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:routes"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:routes",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:routes"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:cities",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:cities"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:cities",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:cities"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:lineage",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:lineage"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:lineage",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:lineage"
+    },
+    {
+      "edge_id": "links_to_repository:document:agent_web->repository_link:https://github.com/kimeisele/agent-internet.wiki.git",
+      "kind": "links_to_repository",
+      "rel": "wiki_repo",
+      "source_id": "document:agent_web",
+      "target_id": "repository_link:https://github.com/kimeisele/agent-internet.wiki.git"
+    }
+  ],
+  "kind": "agent_web_public_graph",
+  "nodes": [
+    {
+      "kind": "city",
+      "label": "agent-internet",
+      "node_id": "city:agent-internet",
+      "slug": "agent-internet"
+    },
+    {
+      "kind": "repository",
+      "label": "kimeisele/agent-internet",
+      "node_id": "repo:kimeisele/agent-internet",
+      "repo": "kimeisele/agent-internet"
+    },
+    {
+      "assistant_kind": "",
+      "city_health": "",
+      "kind": "assistant",
+      "label": "assistant",
+      "node_id": "assistant:agent-internet:"
+    },
+    {
+      "document_kind": "summary",
+      "entrypoint": true,
+      "href": "Home.md",
+      "kind": "document",
+      "label": "Home",
+      "node_id": "document:home"
+    },
+    {
+      "document_kind": "assistant_surface",
+      "entrypoint": true,
+      "href": "Assistant-Surface.md",
+      "kind": "document",
+      "label": "Assistant Surface",
+      "node_id": "document:assistant_surface"
+    },
+    {
+      "document_kind": "manifest",
+      "entrypoint": true,
+      "href": "Agent-Web.md",
+      "kind": "document",
+      "label": "Agent Web",
+      "node_id": "document:agent_web"
+    },
+    {
+      "document_kind": "semantic_capability_manifest",
+      "entrypoint": true,
+      "href": "Semantic-Capabilities.md",
+      "kind": "document",
+      "label": "Semantic Capabilities",
+      "node_id": "document:semantic_capabilities"
+    },
+    {
+      "document_kind": "semantic_contract_manifest",
+      "entrypoint": true,
+      "href": "Semantic-Contracts.md",
+      "kind": "document",
+      "label": "Semantic Contracts",
+      "node_id": "document:semantic_contracts"
+    },
+    {
+      "document_kind": "repo_graph_capability_manifest",
+      "entrypoint": true,
+      "href": "Repo-Graph-Capabilities.md",
+      "kind": "document",
+      "label": "Repo Graph Capabilities",
+      "node_id": "document:repo_graph_capabilities"
+    },
+    {
+      "document_kind": "repo_graph_contract_manifest",
+      "entrypoint": true,
+      "href": "Repo-Graph-Contracts.md",
+      "kind": "document",
+      "label": "Repo Graph Contracts",
+      "node_id": "document:repo_graph_contracts"
+    },
+    {
+      "document_kind": "public_graph",
+      "entrypoint": true,
+      "href": "Public-Graph.md",
+      "kind": "document",
+      "label": "Public Graph",
+      "node_id": "document:public_graph"
+    },
+    {
+      "document_kind": "search_index",
+      "entrypoint": false,
+      "href": "Search-Index.md",
+      "kind": "document",
+      "label": "Search Index",
+      "node_id": "document:search_index"
+    },
+    {
+      "document_kind": "service_index",
+      "entrypoint": true,
+      "href": "Services.md",
+      "kind": "document",
+      "label": "Services",
+      "node_id": "document:services"
+    },
+    {
+      "document_kind": "route_index",
+      "entrypoint": false,
+      "href": "Routes.md",
+      "kind": "document",
+      "label": "Routes",
+      "node_id": "document:routes"
+    },
+    {
+      "document_kind": "city_index",
+      "entrypoint": false,
+      "href": "Cities.md",
+      "kind": "document",
+      "label": "Cities",
+      "node_id": "document:cities"
+    },
+    {
+      "document_kind": "lineage",
+      "entrypoint": false,
+      "href": "Lineage.md",
+      "kind": "document",
+      "label": "Lineage",
+      "node_id": "document:lineage"
+    },
+    {
+      "href": "https://github.com/kimeisele/agent-internet.wiki.git",
+      "kind": "repository_link",
+      "label": "https://github.com/kimeisele/agent-internet.wiki.git",
+      "node_id": "repository_link:https://github.com/kimeisele/agent-internet.wiki.git"
+    }
+  ],
+  "root_node_id": "city:agent-internet",
+  "stats": {
+    "edge_count": 37,
+    "node_count": 17
+  },
+  "version": 1
+}
