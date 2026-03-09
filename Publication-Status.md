@@ -1,8 +1,8 @@
 # Publication Status
 
 - Status: `published`
-- Published At (UTC): `2026-03-09T15:06:35Z`
-- Source SHA: `f0cfac0e46e29adab0934f9380cfaa967f46be3d`
+- Published At (UTC): `2026-03-09T15:25:11Z`
+- Source SHA: `c2444cc87f37edb44a49ca2142d0e36809de00ea`
 - Workflow: `Publish Agent Web Wiki`
 - Push Requested: `True`
 - Prune Generated: `True`
@@ -17,19 +17,19 @@
 
 ## Commit Intent
 
-- `agent-web: publish surfaces from f0cfac0e46e29adab0934f9380cfaa967f46be3d`
+- `agent-web: publish surfaces from c2444cc87f37edb44a49ca2142d0e36809de00ea`
 
 ## Raw Snapshot
 
 {
-  "commit_message": "agent-web: publish surfaces from f0cfac0e46e29adab0934f9380cfaa967f46be3d",
+  "commit_message": "agent-web: publish surfaces from c2444cc87f37edb44a49ca2142d0e36809de00ea",
   "heartbeat_enabled": true,
   "kind": "agent_internet_publication_status",
   "prune_generated": true,
-  "published_at_utc": "2026-03-09T15:06:35Z",
+  "published_at_utc": "2026-03-09T15:25:11Z",
   "push_requested": true,
   "schedule_interval_seconds": 3600,
-  "source_sha": "f0cfac0e46e29adab0934f9380cfaa967f46be3d",
+  "source_sha": "c2444cc87f37edb44a49ca2142d0e36809de00ea",
   "stale_after_seconds": 7200,
   "status": "published",
   "version": 1,
