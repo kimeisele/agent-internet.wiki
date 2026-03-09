@@ -2,11 +2,11 @@
 
 - Status: `instrumented`
 - Branch: `main`
-- Source SHA: `db0a200cfadd5820f8e93335426db74f91843727`
-- Tracked Files: `130`
-- Python Files: `116`
-- Package Files: `61`
-- Test Files: `53`
+- Source SHA: `9cc43b7173c60b88cb04585252dff004838c6c43`
+- Tracked Files: `132`
+- Python Files: `118`
+- Package Files: `62`
+- Test Files: `54`
 - Workflow Files: `1`
 - Markdown Files: `11`
 - Has pyproject: `True`
@@ -22,12 +22,12 @@
   "has_tests": true,
   "has_workflows": true,
   "markdown_file_count": 11,
-  "package_python_file_count": 61,
-  "python_file_count": 116,
-  "source_sha": "db0a200cfadd5820f8e93335426db74f91843727",
+  "package_python_file_count": 62,
+  "python_file_count": 118,
+  "source_sha": "9cc43b7173c60b88cb04585252dff004838c6c43",
   "status": "instrumented",
-  "test_file_count": 53,
-  "tracked_file_count": 130,
+  "test_file_count": 54,
+  "tracked_file_count": 132,
   "tracked_worktree_dirty": false,
   "workflow_file_count": 1
 }
