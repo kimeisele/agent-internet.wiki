@@ -7,15 +7,22 @@
   "repo_root": "/home/runner/work/agent-internet/agent-internet",
   "shared_pages": [
     "Home.md",
+    "Node-Health.md",
+    "Federation-Status.md",
+    "Surface-Integrity.md",
+    "Repo-Quality.md",
     "Assistant-Surface.md",
-    "Git-Federation.md",
     "Agent-Web.md",
+    "Git-Federation.md",
     "Semantic-Capabilities.md",
     "Semantic-Contracts.md",
     "Repo-Graph-Capabilities.md",
     "Repo-Graph-Contracts.md",
     "Public-Graph.md",
     "Search-Index.md",
+    "Services.md",
+    "Routes.md",
+    "Cities.md",
     "Lineage.md"
   ],
   "wiki_repo_url": "https://github.com/kimeisele/agent-internet.wiki.git"

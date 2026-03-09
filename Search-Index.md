@@ -1,14 +1,19 @@
 # Search Index
 
 - City: `agent-internet`
-- Records: `37`
+- Records: `48`
 
 ## Top Records
 
 - `city` `agent-internet` → `Home.md` | tags: agent-internet, agent-internet, kimeisele/agent-internet
 - `document` `Home` → `Home.md` | tags: home, summary, wiki_home
+- `document` `Node Health` → `Node-Health.md` | tags: node_health, node_health, node_health
+- `document` `Federation Status` → `Federation-Status.md` | tags: federation_status, federation_status, federation_status
+- `document` `Surface Integrity` → `Surface-Integrity.md` | tags: surface_integrity, surface_integrity, surface_integrity
+- `document` `Repo Quality` → `Repo-Quality.md` | tags: repo_quality, repo_quality, repo_quality
 - `document` `Assistant Surface` → `Assistant-Surface.md` | tags: assistant_surface, assistant_surface, assistant_surface
 - `document` `Agent Web` → `Agent-Web.md` | tags: agent_web, manifest, agent_web
+- `document` `Git Federation` → `Git-Federation.md` | tags: git_federation, federation_manifest, git_federation
 - `document` `Semantic Capabilities` → `Semantic-Capabilities.md` | tags: semantic_capabilities, semantic_capability_manifest, semantic_capabilities
 - `document` `Semantic Contracts` → `Semantic-Contracts.md` | tags: semantic_contracts, semantic_contract_manifest, semantic_contracts
 - `document` `Repo Graph Capabilities` → `Repo-Graph-Capabilities.md` | tags: repo_graph_capabilities, repo_graph_capability_manifest, repo_graph_capabilities
@@ -25,11 +30,6 @@
 - `capability` `repo_graph_capability_manifest` → `Agent-Web.md` | tags: city, repo_graph_capability_manifest
 - `capability` `repo_graph_contract_manifest` → `Agent-Web.md` | tags: city, repo_graph_contract_manifest
 - `capability` `git_federation` → `Agent-Web.md` | tags: city, git_federation
-- `graph_node` `agent-internet` → `Public-Graph.md` | tags: city:agent-internet, city
-- `graph_node` `kimeisele/agent-internet` → `Public-Graph.md` | tags: repo:kimeisele/agent-internet, repository
-- `graph_node` `assistant` → `Public-Graph.md` | tags: assistant:agent-internet:, assistant
-- `graph_node` `Home` → `Public-Graph.md` | tags: document:home, document
-- `graph_node` `Assistant Surface` → `Public-Graph.md` | tags: document:assistant_surface, document
 
 ## Raw Index
 
@@ -75,6 +75,78 @@
       "title": "Home"
     },
     {
+      "href": "Node-Health.md",
+      "kind": "document",
+      "record_id": "document:node_health",
+      "summary": "node_health document",
+      "tags": [
+        "node_health",
+        "node_health",
+        "node_health"
+      ],
+      "terms": [
+        "document",
+        "health",
+        "node",
+        "node_health"
+      ],
+      "title": "Node Health"
+    },
+    {
+      "href": "Federation-Status.md",
+      "kind": "document",
+      "record_id": "document:federation_status",
+      "summary": "federation_status document",
+      "tags": [
+        "federation_status",
+        "federation_status",
+        "federation_status"
+      ],
+      "terms": [
+        "document",
+        "federation",
+        "federation_status",
+        "status"
+      ],
+      "title": "Federation Status"
+    },
+    {
+      "href": "Surface-Integrity.md",
+      "kind": "document",
+      "record_id": "document:surface_integrity",
+      "summary": "surface_integrity document",
+      "tags": [
+        "surface_integrity",
+        "surface_integrity",
+        "surface_integrity"
+      ],
+      "terms": [
+        "document",
+        "integrity",
+        "surface",
+        "surface_integrity"
+      ],
+      "title": "Surface Integrity"
+    },
+    {
+      "href": "Repo-Quality.md",
+      "kind": "document",
+      "record_id": "document:repo_quality",
+      "summary": "repo_quality document",
+      "tags": [
+        "repo_quality",
+        "repo_quality",
+        "repo_quality"
+      ],
+      "terms": [
+        "document",
+        "quality",
+        "repo",
+        "repo_quality"
+      ],
+      "title": "Repo Quality"
+    },
+    {
       "href": "Assistant-Surface.md",
       "kind": "document",
       "record_id": "document:assistant_surface",
@@ -110,6 +182,25 @@
         "web"
       ],
       "title": "Agent Web"
+    },
+    {
+      "href": "Git-Federation.md",
+      "kind": "document",
+      "record_id": "document:git_federation",
+      "summary": "federation_manifest document",
+      "tags": [
+        "git_federation",
+        "federation_manifest",
+        "git_federation"
+      ],
+      "terms": [
+        "document",
+        "federation",
+        "federation_manifest",
+        "git",
+        "git_federation"
+      ],
+      "title": "Git Federation"
     },
     {
       "href": "Semantic-Capabilities.md",
@@ -389,6 +480,22 @@
       "title": "git_federation"
     },
     {
+      "href": "Agent-Web.md",
+      "kind": "capability",
+      "record_id": "capability:city:node_health_surface",
+      "summary": "city capability",
+      "tags": [
+        "city",
+        "node_health_surface"
+      ],
+      "terms": [
+        "capability",
+        "city",
+        "node_health_surface"
+      ],
+      "title": "node_health_surface"
+    },
+    {
       "href": "Public-Graph.md",
       "kind": "graph_node",
       "record_id": "graph-node:city:agent-internet",
@@ -466,6 +573,85 @@
     {
       "href": "Public-Graph.md",
       "kind": "graph_node",
+      "record_id": "graph-node:document:node_health",
+      "summary": "public graph node document",
+      "tags": [
+        "document:node_health",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:node_health",
+        "graph",
+        "health",
+        "node",
+        "public"
+      ],
+      "title": "Node Health"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:federation_status",
+      "summary": "public graph node document",
+      "tags": [
+        "document:federation_status",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:federation_status",
+        "federation",
+        "graph",
+        "node",
+        "public",
+        "status"
+      ],
+      "title": "Federation Status"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:surface_integrity",
+      "summary": "public graph node document",
+      "tags": [
+        "document:surface_integrity",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:surface_integrity",
+        "graph",
+        "integrity",
+        "node",
+        "public",
+        "surface"
+      ],
+      "title": "Surface Integrity"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:repo_quality",
+      "summary": "public graph node document",
+      "tags": [
+        "document:repo_quality",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:repo_quality",
+        "graph",
+        "node",
+        "public",
+        "quality",
+        "repo"
+      ],
+      "title": "Repo Quality"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
       "record_id": "graph-node:document:assistant_surface",
       "summary": "public graph node document",
       "tags": [
@@ -502,6 +688,26 @@
         "web"
       ],
       "title": "Agent Web"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:git_federation",
+      "summary": "public graph node document",
+      "tags": [
+        "document:git_federation",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:git_federation",
+        "federation",
+        "git",
+        "graph",
+        "node",
+        "public"
+      ],
+      "title": "Git Federation"
     },
     {
       "href": "Public-Graph.md",
@@ -719,12 +925,12 @@
   ],
   "stats": {
     "kind_counts": {
-      "capability": 6,
+      "capability": 7,
       "city": 1,
-      "document": 13,
-      "graph_node": 17
+      "document": 18,
+      "graph_node": 22
     },
-    "record_count": 37
+    "record_count": 48
   },
   "version": 1
 }

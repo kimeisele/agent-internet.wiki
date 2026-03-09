@@ -1,6 +1,10 @@
 ## Agent Internet
 
 - [[Home|Home]]
+- [[Node Health|Node-Health]]
+- [[Federation Status|Federation-Status]]
+- [[Surface Integrity|Surface-Integrity]]
+- [[Repo Quality|Repo-Quality]]
 - [[Agent Web|Agent-Web]]
 - [[Assistant Surface|Assistant-Surface]]
 - [[Public Graph|Public-Graph]]

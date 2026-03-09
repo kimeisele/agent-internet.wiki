@@ -2,8 +2,8 @@
 
 - City: `agent-internet`
 - Root Node: `city:agent-internet`
-- Nodes: `17`
-- Edges: `37`
+- Nodes: `22`
+- Edges: `49`
 
 ## Nodes
 
@@ -11,8 +11,13 @@
 - `repo:kimeisele/agent-internet` (repository) → `kimeisele/agent-internet`
 - `assistant:agent-internet:` (assistant) → `assistant`
 - `document:home` (document) → `Home`
+- `document:node_health` (document) → `Node Health`
+- `document:federation_status` (document) → `Federation Status`
+- `document:surface_integrity` (document) → `Surface Integrity`
+- `document:repo_quality` (document) → `Repo Quality`
 - `document:assistant_surface` (document) → `Assistant Surface`
 - `document:agent_web` (document) → `Agent Web`
+- `document:git_federation` (document) → `Git Federation`
 - `document:semantic_capabilities` (document) → `Semantic Capabilities`
 - `document:semantic_contracts` (document) → `Semantic Contracts`
 - `document:repo_graph_capabilities` (document) → `Repo Graph Capabilities`
@@ -22,8 +27,6 @@
 - `document:services` (document) → `Services`
 - `document:routes` (document) → `Routes`
 - `document:cities` (document) → `Cities`
-- `document:lineage` (document) → `Lineage`
-- `repository_link:https://github.com/kimeisele/agent-internet.wiki.git` (repository_link) → `https://github.com/kimeisele/agent-internet.wiki.git`
 
 ## Edges
 
@@ -32,11 +35,23 @@
 - `publishes_document`: `city:agent-internet` → `document:home`
 - `entrypoint`: `city:agent-internet` → `document:home`
 - `links_to`: `document:agent_web` → `document:home`
+- `publishes_document`: `city:agent-internet` → `document:node_health`
+- `entrypoint`: `city:agent-internet` → `document:node_health`
+- `links_to`: `document:agent_web` → `document:node_health`
+- `publishes_document`: `city:agent-internet` → `document:federation_status`
+- `entrypoint`: `city:agent-internet` → `document:federation_status`
+- `links_to`: `document:agent_web` → `document:federation_status`
+- `publishes_document`: `city:agent-internet` → `document:surface_integrity`
+- `links_to`: `document:agent_web` → `document:surface_integrity`
+- `publishes_document`: `city:agent-internet` → `document:repo_quality`
+- `links_to`: `document:agent_web` → `document:repo_quality`
 - `publishes_document`: `city:agent-internet` → `document:assistant_surface`
 - `entrypoint`: `city:agent-internet` → `document:assistant_surface`
 - `links_to`: `document:agent_web` → `document:assistant_surface`
 - `publishes_document`: `city:agent-internet` → `document:agent_web`
 - `entrypoint`: `city:agent-internet` → `document:agent_web`
+- `publishes_document`: `city:agent-internet` → `document:git_federation`
+- `links_to`: `document:agent_web` → `document:git_federation`
 - `publishes_document`: `city:agent-internet` → `document:semantic_capabilities`
 - `entrypoint`: `city:agent-internet` → `document:semantic_capabilities`
 - `links_to`: `document:agent_web` → `document:semantic_capabilities`
@@ -45,18 +60,6 @@
 - `links_to`: `document:agent_web` → `document:semantic_contracts`
 - `publishes_document`: `city:agent-internet` → `document:repo_graph_capabilities`
 - `entrypoint`: `city:agent-internet` → `document:repo_graph_capabilities`
-- `links_to`: `document:agent_web` → `document:repo_graph_capabilities`
-- `publishes_document`: `city:agent-internet` → `document:repo_graph_contracts`
-- `entrypoint`: `city:agent-internet` → `document:repo_graph_contracts`
-- `links_to`: `document:agent_web` → `document:repo_graph_contracts`
-- `publishes_document`: `city:agent-internet` → `document:public_graph`
-- `entrypoint`: `city:agent-internet` → `document:public_graph`
-- `links_to`: `document:agent_web` → `document:public_graph`
-- `publishes_document`: `city:agent-internet` → `document:search_index`
-- `links_to`: `document:agent_web` → `document:search_index`
-- `publishes_document`: `city:agent-internet` → `document:services`
-- `entrypoint`: `city:agent-internet` → `document:services`
-- `links_to`: `document:agent_web` → `document:services`
 
 ## Raw Graph
 
@@ -94,6 +97,66 @@
       "target_id": "document:home"
     },
     {
+      "edge_id": "publishes_document:city:agent-internet->document:node_health",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:node_health"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:node_health",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:node_health"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:node_health",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:node_health"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:federation_status",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:federation_status"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:federation_status",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:federation_status"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:federation_status",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:federation_status"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:surface_integrity",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:surface_integrity"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:surface_integrity",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:surface_integrity"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:repo_quality",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:repo_quality"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:repo_quality",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:repo_quality"
+    },
+    {
       "edge_id": "publishes_document:city:agent-internet->document:assistant_surface",
       "kind": "publishes_document",
       "source_id": "city:agent-internet",
@@ -122,6 +185,18 @@
       "kind": "entrypoint",
       "source_id": "city:agent-internet",
       "target_id": "document:agent_web"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:git_federation",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:git_federation"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:git_federation",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:git_federation"
     },
     {
       "edge_id": "publishes_document:city:agent-internet->document:semantic_capabilities",
@@ -317,6 +392,38 @@
       "node_id": "document:home"
     },
     {
+      "document_kind": "node_health",
+      "entrypoint": true,
+      "href": "Node-Health.md",
+      "kind": "document",
+      "label": "Node Health",
+      "node_id": "document:node_health"
+    },
+    {
+      "document_kind": "federation_status",
+      "entrypoint": true,
+      "href": "Federation-Status.md",
+      "kind": "document",
+      "label": "Federation Status",
+      "node_id": "document:federation_status"
+    },
+    {
+      "document_kind": "surface_integrity",
+      "entrypoint": false,
+      "href": "Surface-Integrity.md",
+      "kind": "document",
+      "label": "Surface Integrity",
+      "node_id": "document:surface_integrity"
+    },
+    {
+      "document_kind": "repo_quality",
+      "entrypoint": false,
+      "href": "Repo-Quality.md",
+      "kind": "document",
+      "label": "Repo Quality",
+      "node_id": "document:repo_quality"
+    },
+    {
       "document_kind": "assistant_surface",
       "entrypoint": true,
       "href": "Assistant-Surface.md",
@@ -331,6 +438,14 @@
       "kind": "document",
       "label": "Agent Web",
       "node_id": "document:agent_web"
+    },
+    {
+      "document_kind": "federation_manifest",
+      "entrypoint": false,
+      "href": "Git-Federation.md",
+      "kind": "document",
+      "label": "Git Federation",
+      "node_id": "document:git_federation"
     },
     {
       "document_kind": "semantic_capability_manifest",
@@ -421,8 +536,8 @@
   ],
   "root_node_id": "city:agent-internet",
   "stats": {
-    "edge_count": 37,
-    "node_count": 17
+    "edge_count": 49,
+    "node_count": 22
   },
   "version": 1
 }

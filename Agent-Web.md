@@ -12,8 +12,13 @@
 ## Documents
 
 - `home` → `Home.md` (summary, entrypoint=True)
+- `node_health` → `Node-Health.md` (node_health, entrypoint=True)
+- `federation_status` → `Federation-Status.md` (federation_status, entrypoint=True)
+- `surface_integrity` → `Surface-Integrity.md` (surface_integrity, entrypoint=False)
+- `repo_quality` → `Repo-Quality.md` (repo_quality, entrypoint=False)
 - `assistant_surface` → `Assistant-Surface.md` (assistant_surface, entrypoint=True)
 - `agent_web` → `Agent-Web.md` (manifest, entrypoint=True)
+- `git_federation` → `Git-Federation.md` (federation_manifest, entrypoint=False)
 - `semantic_capabilities` → `Semantic-Capabilities.md` (semantic_capability_manifest, entrypoint=True)
 - `semantic_contracts` → `Semantic-Contracts.md` (semantic_contract_manifest, entrypoint=True)
 - `repo_graph_capabilities` → `Repo-Graph-Capabilities.md` (repo_graph_capability_manifest, entrypoint=True)
@@ -29,6 +34,10 @@
 
 - `default` → `agent_web` / `agent_web`
 - `home` → `home` / `wiki_home`
+- `node_health` → `node_health` / `node_health`
+- `federation_status` → `federation_status` / `federation_status`
+- `surface_integrity` → `surface_integrity` / `surface_integrity`
+- `repo_quality` → `repo_quality` / `repo_quality`
 - `assistant_surface` → `assistant_surface` / `assistant_surface`
 - `semantic_capabilities` → `semantic_capabilities` / `semantic_capabilities`
 - `semantic_contracts` → `semantic_contracts` / `semantic_contracts`
@@ -36,8 +45,10 @@
 - `repo_graph_contracts` → `repo_graph_contracts` / `repo_graph_contracts`
 - `public_graph` → `public_graph` / `public_graph`
 - `search_index` → `search_index` / `search_index`
+- `git_federation` → `git_federation` / `git_federation`
 - `services` → `services` / `services`
 - `routes` → `routes` / `routes`
+- `cities` → `cities` / `cities`
 - `lineage` → `lineage` / `lineage`
 
 ## Service Affordances
@@ -46,8 +57,13 @@
 ## Links
 
 - `wiki_home` → `Home.md` [document]
+- `node_health` → `Node-Health.md` [document]
+- `federation_status` → `Federation-Status.md` [document]
+- `surface_integrity` → `Surface-Integrity.md` [document]
+- `repo_quality` → `Repo-Quality.md` [document]
 - `assistant_surface` → `Assistant-Surface.md` [document]
 - `agent_web` → `Agent-Web.md` [document]
+- `git_federation` → `Git-Federation.md` [document]
 - `semantic_capabilities` → `Semantic-Capabilities.md` [document]
 - `semantic_contracts` → `Semantic-Contracts.md` [document]
 - `repo_graph_capabilities` → `Repo-Graph-Capabilities.md` [document]
@@ -79,7 +95,8 @@
       "semantic_contract_manifest",
       "repo_graph_capability_manifest",
       "repo_graph_contract_manifest",
-      "git_federation"
+      "git_federation",
+      "node_health_surface"
     ]
   },
   "documents": [
@@ -91,6 +108,42 @@
       "media_type": "text/markdown",
       "rel": "wiki_home",
       "title": "Home"
+    },
+    {
+      "document_id": "node_health",
+      "entrypoint": true,
+      "href": "Node-Health.md",
+      "kind": "node_health",
+      "media_type": "text/markdown",
+      "rel": "node_health",
+      "title": "Node Health"
+    },
+    {
+      "document_id": "federation_status",
+      "entrypoint": true,
+      "href": "Federation-Status.md",
+      "kind": "federation_status",
+      "media_type": "text/markdown",
+      "rel": "federation_status",
+      "title": "Federation Status"
+    },
+    {
+      "document_id": "surface_integrity",
+      "entrypoint": false,
+      "href": "Surface-Integrity.md",
+      "kind": "surface_integrity",
+      "media_type": "text/markdown",
+      "rel": "surface_integrity",
+      "title": "Surface Integrity"
+    },
+    {
+      "document_id": "repo_quality",
+      "entrypoint": false,
+      "href": "Repo-Quality.md",
+      "kind": "repo_quality",
+      "media_type": "text/markdown",
+      "rel": "repo_quality",
+      "title": "Repo Quality"
     },
     {
       "document_id": "assistant_surface",
@@ -109,6 +162,15 @@
       "media_type": "text/markdown",
       "rel": "agent_web",
       "title": "Agent Web"
+    },
+    {
+      "document_id": "git_federation",
+      "entrypoint": false,
+      "href": "Git-Federation.md",
+      "kind": "federation_manifest",
+      "media_type": "text/markdown",
+      "rel": "git_federation",
+      "title": "Git Federation"
     },
     {
       "document_id": "semantic_capabilities",
@@ -206,9 +268,21 @@
       "document_id": "assistant_surface",
       "rel": "assistant_surface"
     },
+    "cities": {
+      "document_id": "cities",
+      "rel": "cities"
+    },
     "default": {
       "document_id": "agent_web",
       "rel": "agent_web"
+    },
+    "federation_status": {
+      "document_id": "federation_status",
+      "rel": "federation_status"
+    },
+    "git_federation": {
+      "document_id": "git_federation",
+      "rel": "git_federation"
     },
     "home": {
       "document_id": "home",
@@ -217,6 +291,10 @@
     "lineage": {
       "document_id": "lineage",
       "rel": "lineage"
+    },
+    "node_health": {
+      "document_id": "node_health",
+      "rel": "node_health"
     },
     "public_graph": {
       "document_id": "public_graph",
@@ -229,6 +307,10 @@
     "repo_graph_contracts": {
       "document_id": "repo_graph_contracts",
       "rel": "repo_graph_contracts"
+    },
+    "repo_quality": {
+      "document_id": "repo_quality",
+      "rel": "repo_quality"
     },
     "routes": {
       "document_id": "routes",
@@ -249,6 +331,10 @@
     "services": {
       "document_id": "services",
       "rel": "services"
+    },
+    "surface_integrity": {
+      "document_id": "surface_integrity",
+      "rel": "surface_integrity"
     }
   },
   "identity": {
@@ -268,6 +354,42 @@
       "rel": "wiki_home"
     },
     {
+      "document_id": "node_health",
+      "document_kind": "node_health",
+      "entrypoint": true,
+      "href": "Node-Health.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "node_health"
+    },
+    {
+      "document_id": "federation_status",
+      "document_kind": "federation_status",
+      "entrypoint": true,
+      "href": "Federation-Status.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "federation_status"
+    },
+    {
+      "document_id": "surface_integrity",
+      "document_kind": "surface_integrity",
+      "entrypoint": false,
+      "href": "Surface-Integrity.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "surface_integrity"
+    },
+    {
+      "document_id": "repo_quality",
+      "document_kind": "repo_quality",
+      "entrypoint": false,
+      "href": "Repo-Quality.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "repo_quality"
+    },
+    {
       "document_id": "assistant_surface",
       "document_kind": "assistant_surface",
       "entrypoint": true,
@@ -284,6 +406,15 @@
       "kind": "document",
       "media_type": "text/markdown",
       "rel": "agent_web"
+    },
+    {
+      "document_id": "git_federation",
+      "document_kind": "federation_manifest",
+      "entrypoint": false,
+      "href": "Git-Federation.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "git_federation"
     },
     {
       "document_id": "semantic_capabilities",
