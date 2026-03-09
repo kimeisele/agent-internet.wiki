@@ -1,0 +1,19 @@
+{
+  "files": [
+    "Agent-Web.md",
+    "Cities.md",
+    "Git-Federation.md",
+    "Home.md",
+    "Lineage.md",
+    "Public-Graph.md",
+    "Repo-Graph-Capabilities.md",
+    "Repo-Graph-Contracts.md",
+    "Routes.md",
+    "Search-Index.md",
+    "Semantic-Capabilities.md",
+    "Semantic-Contracts.md",
+    "Services.md"
+  ],
+  "kind": "generated_wiki_inventory",
+  "version": 1
+}
