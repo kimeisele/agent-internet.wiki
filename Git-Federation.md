@@ -7,6 +7,7 @@
   "repo_root": "/home/runner/work/agent-internet/agent-internet",
   "shared_pages": [
     "Home.md",
+    "Assistant-Surface.md",
     "Git-Federation.md",
     "Agent-Web.md",
     "Semantic-Capabilities.md",

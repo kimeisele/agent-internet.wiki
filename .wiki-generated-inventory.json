@@ -1,6 +1,7 @@
 {
   "files": [
     "Agent-Web.md",
+    "Assistant-Surface.md",
     "Cities.md",
     "Git-Federation.md",
     "Home.md",
@@ -12,7 +13,9 @@
     "Search-Index.md",
     "Semantic-Capabilities.md",
     "Semantic-Contracts.md",
-    "Services.md"
+    "Services.md",
+    "_Footer.md",
+    "_Sidebar.md"
   ],
   "kind": "generated_wiki_inventory",
   "version": 1
