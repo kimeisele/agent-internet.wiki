@@ -1,13 +1,14 @@
 # Search Index
 
 - City: `agent-internet`
-- Records: `48`
+- Records: `50`
 
 ## Top Records
 
 - `city` `agent-internet` → `Home.md` | tags: agent-internet, agent-internet, kimeisele/agent-internet
 - `document` `Home` → `Home.md` | tags: home, summary, wiki_home
 - `document` `Node Health` → `Node-Health.md` | tags: node_health, node_health, node_health
+- `document` `Publication Status` → `Publication-Status.md` | tags: publication_status, publication_status, publication_status
 - `document` `Federation Status` → `Federation-Status.md` | tags: federation_status, federation_status, federation_status
 - `document` `Surface Integrity` → `Surface-Integrity.md` | tags: surface_integrity, surface_integrity, surface_integrity
 - `document` `Repo Quality` → `Repo-Quality.md` | tags: repo_quality, repo_quality, repo_quality
@@ -29,7 +30,6 @@
 - `capability` `semantic_contract_manifest` → `Agent-Web.md` | tags: city, semantic_contract_manifest
 - `capability` `repo_graph_capability_manifest` → `Agent-Web.md` | tags: city, repo_graph_capability_manifest
 - `capability` `repo_graph_contract_manifest` → `Agent-Web.md` | tags: city, repo_graph_contract_manifest
-- `capability` `git_federation` → `Agent-Web.md` | tags: city, git_federation
 
 ## Raw Index
 
@@ -91,6 +91,24 @@
         "node_health"
       ],
       "title": "Node Health"
+    },
+    {
+      "href": "Publication-Status.md",
+      "kind": "document",
+      "record_id": "document:publication_status",
+      "summary": "publication_status document",
+      "tags": [
+        "publication_status",
+        "publication_status",
+        "publication_status"
+      ],
+      "terms": [
+        "document",
+        "publication",
+        "publication_status",
+        "status"
+      ],
+      "title": "Publication Status"
     },
     {
       "href": "Federation-Status.md",
@@ -592,6 +610,26 @@
     {
       "href": "Public-Graph.md",
       "kind": "graph_node",
+      "record_id": "graph-node:document:publication_status",
+      "summary": "public graph node document",
+      "tags": [
+        "document:publication_status",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:publication_status",
+        "graph",
+        "node",
+        "public",
+        "publication",
+        "status"
+      ],
+      "title": "Publication Status"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
       "record_id": "graph-node:document:federation_status",
       "summary": "public graph node document",
       "tags": [
@@ -927,10 +965,10 @@
     "kind_counts": {
       "capability": 7,
       "city": 1,
-      "document": 18,
-      "graph_node": 22
+      "document": 19,
+      "graph_node": 23
     },
-    "record_count": 48
+    "record_count": 50
   },
   "version": 1
 }

@@ -1,9 +1,9 @@
 # Surface Integrity
 
 - Status: `healthy`
-- Rendered Pages: `20`
-- Declared Documents: `18`
-- Shared Pages: `18`
+- Rendered Pages: `21`
+- Declared Documents: `19`
+- Shared Pages: `19`
 - Missing Declared Documents: `0`
 - Missing Shared Pages: `0`
 - Empty Pages: `0`
@@ -26,7 +26,7 @@
     "Services.md",
     "_Footer.md"
   ],
-  "declared_document_count": 18,
+  "declared_document_count": 19,
   "declared_documents": [
     "Agent-Web.md",
     "Assistant-Surface.md",
@@ -37,6 +37,7 @@
     "Lineage.md",
     "Node-Health.md",
     "Public-Graph.md",
+    "Publication-Status.md",
     "Repo-Graph-Capabilities.md",
     "Repo-Graph-Contracts.md",
     "Repo-Quality.md",
@@ -51,7 +52,7 @@
   "missing_declared_documents": [],
   "missing_shared_pages": [],
   "rendered_but_undeclared": [],
-  "rendered_page_count": 20,
+  "rendered_page_count": 21,
   "rendered_pages": [
     "Agent-Web.md",
     "Assistant-Surface.md",
@@ -62,6 +63,7 @@
     "Lineage.md",
     "Node-Health.md",
     "Public-Graph.md",
+    "Publication-Status.md",
     "Repo-Graph-Capabilities.md",
     "Repo-Graph-Contracts.md",
     "Repo-Quality.md",
@@ -74,7 +76,7 @@
     "_Footer.md",
     "_Sidebar.md"
   ],
-  "shared_page_count": 18,
+  "shared_page_count": 19,
   "shared_pages": [
     "Agent-Web.md",
     "Assistant-Surface.md",
@@ -85,6 +87,7 @@
     "Lineage.md",
     "Node-Health.md",
     "Public-Graph.md",
+    "Publication-Status.md",
     "Repo-Graph-Capabilities.md",
     "Repo-Graph-Contracts.md",
     "Repo-Quality.md",

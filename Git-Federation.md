@@ -8,6 +8,7 @@
   "shared_pages": [
     "Home.md",
     "Node-Health.md",
+    "Publication-Status.md",
     "Federation-Status.md",
     "Surface-Integrity.md",
     "Repo-Quality.md",

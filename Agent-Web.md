@@ -13,6 +13,7 @@
 
 - `home` → `Home.md` (summary, entrypoint=True)
 - `node_health` → `Node-Health.md` (node_health, entrypoint=True)
+- `publication_status` → `Publication-Status.md` (publication_status, entrypoint=True)
 - `federation_status` → `Federation-Status.md` (federation_status, entrypoint=True)
 - `surface_integrity` → `Surface-Integrity.md` (surface_integrity, entrypoint=False)
 - `repo_quality` → `Repo-Quality.md` (repo_quality, entrypoint=False)
@@ -35,6 +36,7 @@
 - `default` → `agent_web` / `agent_web`
 - `home` → `home` / `wiki_home`
 - `node_health` → `node_health` / `node_health`
+- `publication_status` → `publication_status` / `publication_status`
 - `federation_status` → `federation_status` / `federation_status`
 - `surface_integrity` → `surface_integrity` / `surface_integrity`
 - `repo_quality` → `repo_quality` / `repo_quality`
@@ -58,6 +60,7 @@
 
 - `wiki_home` → `Home.md` [document]
 - `node_health` → `Node-Health.md` [document]
+- `publication_status` → `Publication-Status.md` [document]
 - `federation_status` → `Federation-Status.md` [document]
 - `surface_integrity` → `Surface-Integrity.md` [document]
 - `repo_quality` → `Repo-Quality.md` [document]
@@ -117,6 +120,15 @@
       "media_type": "text/markdown",
       "rel": "node_health",
       "title": "Node Health"
+    },
+    {
+      "document_id": "publication_status",
+      "entrypoint": true,
+      "href": "Publication-Status.md",
+      "kind": "publication_status",
+      "media_type": "text/markdown",
+      "rel": "publication_status",
+      "title": "Publication Status"
     },
     {
       "document_id": "federation_status",
@@ -300,6 +312,10 @@
       "document_id": "public_graph",
       "rel": "public_graph"
     },
+    "publication_status": {
+      "document_id": "publication_status",
+      "rel": "publication_status"
+    },
     "repo_graph_capabilities": {
       "document_id": "repo_graph_capabilities",
       "rel": "repo_graph_capabilities"
@@ -361,6 +377,15 @@
       "kind": "document",
       "media_type": "text/markdown",
       "rel": "node_health"
+    },
+    {
+      "document_id": "publication_status",
+      "document_kind": "publication_status",
+      "entrypoint": true,
+      "href": "Publication-Status.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "publication_status"
     },
     {
       "document_id": "federation_status",

@@ -2,10 +2,10 @@
 
 - Status: `instrumented`
 - Branch: `main`
-- Source SHA: `4810cf87f9630c4b27ce40027d0b82eb9401ac25`
-- Tracked Files: `111`
-- Python Files: `97`
-- Package Files: `51`
+- Source SHA: `1288da5144b1558cef492014f53bae62dc2623f7`
+- Tracked Files: `112`
+- Python Files: `98`
+- Package Files: `52`
 - Test Files: `44`
 - Workflow Files: `1`
 - Markdown Files: `11`
@@ -22,12 +22,12 @@
   "has_tests": true,
   "has_workflows": true,
   "markdown_file_count": 11,
-  "package_python_file_count": 51,
-  "python_file_count": 97,
-  "source_sha": "4810cf87f9630c4b27ce40027d0b82eb9401ac25",
+  "package_python_file_count": 52,
+  "python_file_count": 98,
+  "source_sha": "1288da5144b1558cef492014f53bae62dc2623f7",
   "status": "instrumented",
   "test_file_count": 44,
-  "tracked_file_count": 111,
+  "tracked_file_count": 112,
   "tracked_worktree_dirty": false,
   "workflow_file_count": 1
 }

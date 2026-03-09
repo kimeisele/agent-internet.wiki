@@ -2,6 +2,7 @@
 
 - [[Home|Home]]
 - [[Node Health|Node-Health]]
+- [[Publication Status|Publication-Status]]
 - [[Federation Status|Federation-Status]]
 - [[Surface Integrity|Surface-Integrity]]
 - [[Repo Quality|Repo-Quality]]

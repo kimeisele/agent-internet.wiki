@@ -2,8 +2,8 @@
 
 - City: `agent-internet`
 - Root Node: `city:agent-internet`
-- Nodes: `22`
-- Edges: `49`
+- Nodes: `23`
+- Edges: `52`
 
 ## Nodes
 
@@ -12,6 +12,7 @@
 - `assistant:agent-internet:` (assistant) → `assistant`
 - `document:home` (document) → `Home`
 - `document:node_health` (document) → `Node Health`
+- `document:publication_status` (document) → `Publication Status`
 - `document:federation_status` (document) → `Federation Status`
 - `document:surface_integrity` (document) → `Surface Integrity`
 - `document:repo_quality` (document) → `Repo Quality`
@@ -26,7 +27,6 @@
 - `document:search_index` (document) → `Search Index`
 - `document:services` (document) → `Services`
 - `document:routes` (document) → `Routes`
-- `document:cities` (document) → `Cities`
 
 ## Edges
 
@@ -38,6 +38,9 @@
 - `publishes_document`: `city:agent-internet` → `document:node_health`
 - `entrypoint`: `city:agent-internet` → `document:node_health`
 - `links_to`: `document:agent_web` → `document:node_health`
+- `publishes_document`: `city:agent-internet` → `document:publication_status`
+- `entrypoint`: `city:agent-internet` → `document:publication_status`
+- `links_to`: `document:agent_web` → `document:publication_status`
 - `publishes_document`: `city:agent-internet` → `document:federation_status`
 - `entrypoint`: `city:agent-internet` → `document:federation_status`
 - `links_to`: `document:agent_web` → `document:federation_status`
@@ -57,9 +60,6 @@
 - `links_to`: `document:agent_web` → `document:semantic_capabilities`
 - `publishes_document`: `city:agent-internet` → `document:semantic_contracts`
 - `entrypoint`: `city:agent-internet` → `document:semantic_contracts`
-- `links_to`: `document:agent_web` → `document:semantic_contracts`
-- `publishes_document`: `city:agent-internet` → `document:repo_graph_capabilities`
-- `entrypoint`: `city:agent-internet` → `document:repo_graph_capabilities`
 
 ## Raw Graph
 
@@ -113,6 +113,24 @@
       "kind": "links_to",
       "source_id": "document:agent_web",
       "target_id": "document:node_health"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:publication_status",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:publication_status"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:publication_status",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:publication_status"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:publication_status",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:publication_status"
     },
     {
       "edge_id": "publishes_document:city:agent-internet->document:federation_status",
@@ -400,6 +418,14 @@
       "node_id": "document:node_health"
     },
     {
+      "document_kind": "publication_status",
+      "entrypoint": true,
+      "href": "Publication-Status.md",
+      "kind": "document",
+      "label": "Publication Status",
+      "node_id": "document:publication_status"
+    },
+    {
       "document_kind": "federation_status",
       "entrypoint": true,
       "href": "Federation-Status.md",
@@ -536,8 +562,8 @@
   ],
   "root_node_id": "city:agent-internet",
   "stats": {
-    "edge_count": 49,
-    "node_count": 22
+    "edge_count": 52,
+    "node_count": 23
   },
   "version": 1
 }
