@@ -9,9 +9,9 @@
 - Source Export SHA256: ``
 - Authority Bundle Source SHA: ``
 - Imported Export Count: `0`
-- Declared Source Pages: `0`
+- Declared Source Documents: `0`
 - Public Summary Records: `0`
 - Repo Graph Nodes: `0`
-- Surface Metadata Pages: `0`
+- Surface Metadata Documents: `0`
 
 No steward authority exports have been imported yet.

@@ -1,7 +1,7 @@
 # Search Index
 
 - City: `agent-internet`
-- Records: `54`
+- Records: `58`
 
 ## Top Records
 
@@ -14,6 +14,8 @@
 - `document` `Repo Quality` → `Repo-Quality.md` | tags: repo_quality, repo_quality, repo_quality
 - `document` `Assistant Surface` → `Assistant-Surface.md` | tags: assistant_surface, assistant_surface, assistant_surface
 - `document` `Agent Web` → `Agent-Web.md` | tags: agent_web, manifest, agent_web
+- `document` `Agent World Authority` → `Agent-World-Authority.md` | tags: agent_world_authority, agent_world_authority, agent_world_authority
+- `document` `Agent World Canonical Surface` → `Agent-World-Canonical-Surface.md` | tags: agent_world_canonical_surface, agent_world_canonical_surface, agent_world_canonical_surface
 - `document` `Steward Authority` → `Steward-Authority.md` | tags: steward_authority, steward_authority, steward_authority
 - `document` `Steward Canonical Surface` → `Steward-Canonical-Surface.md` | tags: steward_canonical_surface, steward_canonical_surface, steward_canonical_surface
 - `document` `Git Federation` → `Git-Federation.md` | tags: git_federation, federation_manifest, git_federation
@@ -28,8 +30,6 @@
 - `document` `Cities` → `Cities.md` | tags: cities, city_index, cities
 - `document` `Lineage` → `Lineage.md` | tags: lineage, lineage, lineage
 - `capability` `agent_web_manifest` → `Agent-Web.md` | tags: city, agent_web_manifest
-- `capability` `semantic_capability_manifest` → `Agent-Web.md` | tags: city, semantic_capability_manifest
-- `capability` `semantic_contract_manifest` → `Agent-Web.md` | tags: city, semantic_contract_manifest
 
 ## Raw Index
 
@@ -200,6 +200,45 @@
         "web"
       ],
       "title": "Agent Web"
+    },
+    {
+      "href": "Agent-World-Authority.md",
+      "kind": "document",
+      "record_id": "document:agent_world_authority",
+      "summary": "agent_world_authority document",
+      "tags": [
+        "agent_world_authority",
+        "agent_world_authority",
+        "agent_world_authority"
+      ],
+      "terms": [
+        "agent",
+        "agent_world_authority",
+        "authority",
+        "document",
+        "world"
+      ],
+      "title": "Agent World Authority"
+    },
+    {
+      "href": "Agent-World-Canonical-Surface.md",
+      "kind": "document",
+      "record_id": "document:agent_world_canonical_surface",
+      "summary": "agent_world_canonical_surface document",
+      "tags": [
+        "agent_world_canonical_surface",
+        "agent_world_canonical_surface",
+        "agent_world_canonical_surface"
+      ],
+      "terms": [
+        "agent",
+        "agent_world_canonical_surface",
+        "canonical",
+        "document",
+        "surface",
+        "world"
+      ],
+      "title": "Agent World Canonical Surface"
     },
     {
       "href": "Steward-Authority.md",
@@ -767,6 +806,49 @@
     {
       "href": "Public-Graph.md",
       "kind": "graph_node",
+      "record_id": "graph-node:document:agent_world_authority",
+      "summary": "public graph node document",
+      "tags": [
+        "document:agent_world_authority",
+        "document"
+      ],
+      "terms": [
+        "agent",
+        "authority",
+        "document",
+        "document:agent_world_authority",
+        "graph",
+        "node",
+        "public",
+        "world"
+      ],
+      "title": "Agent World Authority"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:agent_world_canonical_surface",
+      "summary": "public graph node document",
+      "tags": [
+        "document:agent_world_canonical_surface",
+        "document"
+      ],
+      "terms": [
+        "agent",
+        "canonical",
+        "document",
+        "document:agent_world_canonical_surface",
+        "graph",
+        "node",
+        "public",
+        "surface",
+        "world"
+      ],
+      "title": "Agent World Canonical Surface"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
       "record_id": "graph-node:document:steward_authority",
       "summary": "public graph node document",
       "tags": [
@@ -1043,10 +1125,10 @@
     "kind_counts": {
       "capability": 7,
       "city": 1,
-      "document": 21,
-      "graph_node": 25
+      "document": 23,
+      "graph_node": 27
     },
-    "record_count": 54
+    "record_count": 58
   },
   "version": 1
 }

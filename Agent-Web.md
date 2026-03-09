@@ -19,6 +19,8 @@
 - `repo_quality` → `Repo-Quality.md` (repo_quality, entrypoint=False)
 - `assistant_surface` → `Assistant-Surface.md` (assistant_surface, entrypoint=True)
 - `agent_web` → `Agent-Web.md` (manifest, entrypoint=True)
+- `agent_world_authority` → `Agent-World-Authority.md` (agent_world_authority, entrypoint=True)
+- `agent_world_canonical_surface` → `Agent-World-Canonical-Surface.md` (agent_world_canonical_surface, entrypoint=False)
 - `steward_authority` → `Steward-Authority.md` (steward_authority, entrypoint=True)
 - `steward_canonical_surface` → `Steward-Canonical-Surface.md` (steward_canonical_surface, entrypoint=False)
 - `git_federation` → `Git-Federation.md` (federation_manifest, entrypoint=False)
@@ -40,22 +42,15 @@
 - `node_health` → `node_health` / `node_health`
 - `publication_status` → `publication_status` / `publication_status`
 - `federation_status` → `federation_status` / `federation_status`
-- `surface_integrity` → `surface_integrity` / `surface_integrity`
-- `repo_quality` → `repo_quality` / `repo_quality`
 - `assistant_surface` → `assistant_surface` / `assistant_surface`
+- `agent_world_authority` → `agent_world_authority` / `agent_world_authority`
 - `steward_authority` → `steward_authority` / `steward_authority`
-- `steward_canonical_surface` → `steward_canonical_surface` / `steward_canonical_surface`
 - `semantic_capabilities` → `semantic_capabilities` / `semantic_capabilities`
 - `semantic_contracts` → `semantic_contracts` / `semantic_contracts`
 - `repo_graph_capabilities` → `repo_graph_capabilities` / `repo_graph_capabilities`
 - `repo_graph_contracts` → `repo_graph_contracts` / `repo_graph_contracts`
 - `public_graph` → `public_graph` / `public_graph`
-- `search_index` → `search_index` / `search_index`
-- `git_federation` → `git_federation` / `git_federation`
 - `services` → `services` / `services`
-- `routes` → `routes` / `routes`
-- `cities` → `cities` / `cities`
-- `lineage` → `lineage` / `lineage`
 
 ## Service Affordances
 
@@ -70,6 +65,8 @@
 - `repo_quality` → `Repo-Quality.md` [document]
 - `assistant_surface` → `Assistant-Surface.md` [document]
 - `agent_web` → `Agent-Web.md` [document]
+- `agent_world_authority` → `Agent-World-Authority.md` [document]
+- `agent_world_canonical_surface` → `Agent-World-Canonical-Surface.md` [document]
 - `steward_authority` → `Steward-Authority.md` [document]
 - `steward_canonical_surface` → `Steward-Canonical-Surface.md` [document]
 - `git_federation` → `Git-Federation.md` [document]
@@ -180,6 +177,24 @@
       "media_type": "text/markdown",
       "rel": "agent_web",
       "title": "Agent Web"
+    },
+    {
+      "document_id": "agent_world_authority",
+      "entrypoint": true,
+      "href": "Agent-World-Authority.md",
+      "kind": "agent_world_authority",
+      "media_type": "text/markdown",
+      "rel": "agent_world_authority",
+      "title": "Agent World Authority"
+    },
+    {
+      "document_id": "agent_world_canonical_surface",
+      "entrypoint": false,
+      "href": "Agent-World-Canonical-Surface.md",
+      "kind": "agent_world_canonical_surface",
+      "media_type": "text/markdown",
+      "rel": "agent_world_canonical_surface",
+      "title": "Agent World Canonical Surface"
     },
     {
       "document_id": "steward_authority",
@@ -300,13 +315,13 @@
     }
   ],
   "entrypoints": {
+    "agent_world_authority": {
+      "document_id": "agent_world_authority",
+      "rel": "agent_world_authority"
+    },
     "assistant_surface": {
       "document_id": "assistant_surface",
       "rel": "assistant_surface"
-    },
-    "cities": {
-      "document_id": "cities",
-      "rel": "cities"
     },
     "default": {
       "document_id": "agent_web",
@@ -316,17 +331,9 @@
       "document_id": "federation_status",
       "rel": "federation_status"
     },
-    "git_federation": {
-      "document_id": "git_federation",
-      "rel": "git_federation"
-    },
     "home": {
       "document_id": "home",
       "rel": "wiki_home"
-    },
-    "lineage": {
-      "document_id": "lineage",
-      "rel": "lineage"
     },
     "node_health": {
       "document_id": "node_health",
@@ -348,18 +355,6 @@
       "document_id": "repo_graph_contracts",
       "rel": "repo_graph_contracts"
     },
-    "repo_quality": {
-      "document_id": "repo_quality",
-      "rel": "repo_quality"
-    },
-    "routes": {
-      "document_id": "routes",
-      "rel": "routes"
-    },
-    "search_index": {
-      "document_id": "search_index",
-      "rel": "search_index"
-    },
     "semantic_capabilities": {
       "document_id": "semantic_capabilities",
       "rel": "semantic_capabilities"
@@ -375,14 +370,6 @@
     "steward_authority": {
       "document_id": "steward_authority",
       "rel": "steward_authority"
-    },
-    "steward_canonical_surface": {
-      "document_id": "steward_canonical_surface",
-      "rel": "steward_canonical_surface"
-    },
-    "surface_integrity": {
-      "document_id": "surface_integrity",
-      "rel": "surface_integrity"
     }
   },
   "identity": {
@@ -463,6 +450,24 @@
       "kind": "document",
       "media_type": "text/markdown",
       "rel": "agent_web"
+    },
+    {
+      "document_id": "agent_world_authority",
+      "document_kind": "agent_world_authority",
+      "entrypoint": true,
+      "href": "Agent-World-Authority.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_authority"
+    },
+    {
+      "document_id": "agent_world_canonical_surface",
+      "document_kind": "agent_world_canonical_surface",
+      "entrypoint": false,
+      "href": "Agent-World-Canonical-Surface.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_canonical_surface"
     },
     {
       "document_id": "steward_authority",

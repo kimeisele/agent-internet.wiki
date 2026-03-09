@@ -2,6 +2,8 @@
   "files": [
     ".agent-web-publication.json",
     "Agent-Web.md",
+    "Agent-World-Authority.md",
+    "Agent-World-Canonical-Surface.md",
     "Assistant-Surface.md",
     "Cities.md",
     "Federation-Status.md",

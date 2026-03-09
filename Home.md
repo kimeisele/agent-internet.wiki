@@ -8,6 +8,9 @@
 - Known Cities: `0`
 - Services: `0`
 - Routes: `0`
+- Agent World Projection Status: `blocked`
+- Agent World Source Export Version: ``
+- Agent World Canonical Docs: `0`
 - Steward Projection Status: `blocked`
 - Steward Source Export Version: ``
 - Steward Canonical Docs: `0`

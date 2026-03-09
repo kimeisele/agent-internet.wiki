@@ -2,8 +2,8 @@
 
 - City: `agent-internet`
 - Root Node: `city:agent-internet`
-- Nodes: `25`
-- Edges: `57`
+- Nodes: `27`
+- Edges: `62`
 
 ## Nodes
 
@@ -18,6 +18,8 @@
 - `document:repo_quality` (document) → `Repo Quality`
 - `document:assistant_surface` (document) → `Assistant Surface`
 - `document:agent_web` (document) → `Agent Web`
+- `document:agent_world_authority` (document) → `Agent World Authority`
+- `document:agent_world_canonical_surface` (document) → `Agent World Canonical Surface`
 - `document:steward_authority` (document) → `Steward Authority`
 - `document:steward_canonical_surface` (document) → `Steward Canonical Surface`
 - `document:git_federation` (document) → `Git Federation`
@@ -25,8 +27,6 @@
 - `document:semantic_contracts` (document) → `Semantic Contracts`
 - `document:repo_graph_capabilities` (document) → `Repo Graph Capabilities`
 - `document:repo_graph_contracts` (document) → `Repo Graph Contracts`
-- `document:public_graph` (document) → `Public Graph`
-- `document:search_index` (document) → `Search Index`
 
 ## Edges
 
@@ -53,13 +53,13 @@
 - `links_to`: `document:agent_web` → `document:assistant_surface`
 - `publishes_document`: `city:agent-internet` → `document:agent_web`
 - `entrypoint`: `city:agent-internet` → `document:agent_web`
+- `publishes_document`: `city:agent-internet` → `document:agent_world_authority`
+- `entrypoint`: `city:agent-internet` → `document:agent_world_authority`
+- `links_to`: `document:agent_web` → `document:agent_world_authority`
+- `publishes_document`: `city:agent-internet` → `document:agent_world_canonical_surface`
+- `links_to`: `document:agent_web` → `document:agent_world_canonical_surface`
 - `publishes_document`: `city:agent-internet` → `document:steward_authority`
 - `entrypoint`: `city:agent-internet` → `document:steward_authority`
-- `links_to`: `document:agent_web` → `document:steward_authority`
-- `publishes_document`: `city:agent-internet` → `document:steward_canonical_surface`
-- `links_to`: `document:agent_web` → `document:steward_canonical_surface`
-- `publishes_document`: `city:agent-internet` → `document:git_federation`
-- `links_to`: `document:agent_web` → `document:git_federation`
 
 ## Raw Graph
 
@@ -203,6 +203,36 @@
       "kind": "entrypoint",
       "source_id": "city:agent-internet",
       "target_id": "document:agent_web"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:agent_world_authority",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_world_authority"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:agent_world_authority",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_world_authority"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:agent_world_authority",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:agent_world_authority"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:agent_world_canonical_surface",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_world_canonical_surface"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:agent_world_canonical_surface",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:agent_world_canonical_surface"
     },
     {
       "edge_id": "publishes_document:city:agent-internet->document:steward_authority",
@@ -496,6 +526,22 @@
       "node_id": "document:agent_web"
     },
     {
+      "document_kind": "agent_world_authority",
+      "entrypoint": true,
+      "href": "Agent-World-Authority.md",
+      "kind": "document",
+      "label": "Agent World Authority",
+      "node_id": "document:agent_world_authority"
+    },
+    {
+      "document_kind": "agent_world_canonical_surface",
+      "entrypoint": false,
+      "href": "Agent-World-Canonical-Surface.md",
+      "kind": "document",
+      "label": "Agent World Canonical Surface",
+      "node_id": "document:agent_world_canonical_surface"
+    },
+    {
       "document_kind": "steward_authority",
       "entrypoint": true,
       "href": "Steward-Authority.md",
@@ -608,8 +654,8 @@
   ],
   "root_node_id": "city:agent-internet",
   "stats": {
-    "edge_count": 57,
-    "node_count": 25
+    "edge_count": 62,
+    "node_count": 27
   },
   "version": 1
 }

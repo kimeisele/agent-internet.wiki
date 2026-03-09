@@ -6,7 +6,7 @@
 - Origin: `https://github.com/kimeisele/agent-internet`
 - Wiki: `https://github.com/kimeisele/agent-internet.wiki.git`
 - Capabilities: `7`
-- Shared Pages: `21`
+- Shared Pages: `23`
 - Known Cities: `0`
 - Services: `0`
 - Routes: `0`
@@ -22,6 +22,8 @@
 - `Repo-Quality.md`
 - `Assistant-Surface.md`
 - `Agent-Web.md`
+- `Agent-World-Authority.md`
+- `Agent-World-Canonical-Surface.md`
 - `Steward-Authority.md`
 - `Steward-Canonical-Surface.md`
 - `Git-Federation.md`
@@ -56,7 +58,7 @@
   "repo": "kimeisele/agent-internet",
   "route_count": 0,
   "service_count": 0,
-  "shared_page_count": 21,
+  "shared_page_count": 23,
   "shared_pages": [
     "Home.md",
     "Node-Health.md",
@@ -66,6 +68,8 @@
     "Repo-Quality.md",
     "Assistant-Surface.md",
     "Agent-Web.md",
+    "Agent-World-Authority.md",
+    "Agent-World-Canonical-Surface.md",
     "Steward-Authority.md",
     "Steward-Canonical-Surface.md",
     "Git-Federation.md",

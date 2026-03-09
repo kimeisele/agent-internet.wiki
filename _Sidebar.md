@@ -8,6 +8,8 @@
 - [[Repo Quality|Repo-Quality]]
 - [[Agent Web|Agent-Web]]
 - [[Assistant Surface|Assistant-Surface]]
+- [[Agent World Authority|Agent-World-Authority]]
+- [[Agent World Canonical Surface|Agent-World-Canonical-Surface]]
 - [[Steward Authority|Steward-Authority]]
 - [[Steward Canonical Surface|Steward-Canonical-Surface]]
 - [[Public Graph|Public-Graph]]

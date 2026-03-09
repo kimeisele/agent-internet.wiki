@@ -1,9 +1,9 @@
 # Surface Integrity
 
 - Status: `healthy`
-- Rendered Pages: `23`
-- Declared Documents: `21`
-- Shared Pages: `21`
+- Rendered Pages: `25`
+- Declared Documents: `23`
+- Shared Pages: `23`
 - Missing Declared Documents: `0`
 - Missing Shared Pages: `0`
 - Empty Pages: `0`
@@ -26,9 +26,11 @@
     "Services.md",
     "_Footer.md"
   ],
-  "declared_document_count": 21,
+  "declared_document_count": 23,
   "declared_documents": [
     "Agent-Web.md",
+    "Agent-World-Authority.md",
+    "Agent-World-Canonical-Surface.md",
     "Assistant-Surface.md",
     "Cities.md",
     "Federation-Status.md",
@@ -54,9 +56,11 @@
   "missing_declared_documents": [],
   "missing_shared_pages": [],
   "rendered_but_undeclared": [],
-  "rendered_page_count": 23,
+  "rendered_page_count": 25,
   "rendered_pages": [
     "Agent-Web.md",
+    "Agent-World-Authority.md",
+    "Agent-World-Canonical-Surface.md",
     "Assistant-Surface.md",
     "Cities.md",
     "Federation-Status.md",
@@ -80,9 +84,11 @@
     "_Footer.md",
     "_Sidebar.md"
   ],
-  "shared_page_count": 21,
+  "shared_page_count": 23,
   "shared_pages": [
     "Agent-Web.md",
+    "Agent-World-Authority.md",
+    "Agent-World-Canonical-Surface.md",
     "Assistant-Surface.md",
     "Cities.md",
     "Federation-Status.md",

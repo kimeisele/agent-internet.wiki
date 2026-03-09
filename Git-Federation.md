@@ -14,6 +14,8 @@
     "Repo-Quality.md",
     "Assistant-Surface.md",
     "Agent-Web.md",
+    "Agent-World-Authority.md",
+    "Agent-World-Canonical-Surface.md",
     "Steward-Authority.md",
     "Steward-Canonical-Surface.md",
     "Git-Federation.md",
