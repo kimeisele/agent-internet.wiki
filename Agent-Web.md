@@ -19,6 +19,8 @@
 - `repo_quality` → `Repo-Quality.md` (repo_quality, entrypoint=False)
 - `assistant_surface` → `Assistant-Surface.md` (assistant_surface, entrypoint=True)
 - `agent_web` → `Agent-Web.md` (manifest, entrypoint=True)
+- `steward_authority` → `Steward-Authority.md` (steward_authority, entrypoint=True)
+- `steward_canonical_surface` → `Steward-Canonical-Surface.md` (steward_canonical_surface, entrypoint=False)
 - `git_federation` → `Git-Federation.md` (federation_manifest, entrypoint=False)
 - `semantic_capabilities` → `Semantic-Capabilities.md` (semantic_capability_manifest, entrypoint=True)
 - `semantic_contracts` → `Semantic-Contracts.md` (semantic_contract_manifest, entrypoint=True)
@@ -41,6 +43,8 @@
 - `surface_integrity` → `surface_integrity` / `surface_integrity`
 - `repo_quality` → `repo_quality` / `repo_quality`
 - `assistant_surface` → `assistant_surface` / `assistant_surface`
+- `steward_authority` → `steward_authority` / `steward_authority`
+- `steward_canonical_surface` → `steward_canonical_surface` / `steward_canonical_surface`
 - `semantic_capabilities` → `semantic_capabilities` / `semantic_capabilities`
 - `semantic_contracts` → `semantic_contracts` / `semantic_contracts`
 - `repo_graph_capabilities` → `repo_graph_capabilities` / `repo_graph_capabilities`
@@ -66,6 +70,8 @@
 - `repo_quality` → `Repo-Quality.md` [document]
 - `assistant_surface` → `Assistant-Surface.md` [document]
 - `agent_web` → `Agent-Web.md` [document]
+- `steward_authority` → `Steward-Authority.md` [document]
+- `steward_canonical_surface` → `Steward-Canonical-Surface.md` [document]
 - `git_federation` → `Git-Federation.md` [document]
 - `semantic_capabilities` → `Semantic-Capabilities.md` [document]
 - `semantic_contracts` → `Semantic-Contracts.md` [document]
@@ -174,6 +180,24 @@
       "media_type": "text/markdown",
       "rel": "agent_web",
       "title": "Agent Web"
+    },
+    {
+      "document_id": "steward_authority",
+      "entrypoint": true,
+      "href": "Steward-Authority.md",
+      "kind": "steward_authority",
+      "media_type": "text/markdown",
+      "rel": "steward_authority",
+      "title": "Steward Authority"
+    },
+    {
+      "document_id": "steward_canonical_surface",
+      "entrypoint": false,
+      "href": "Steward-Canonical-Surface.md",
+      "kind": "steward_canonical_surface",
+      "media_type": "text/markdown",
+      "rel": "steward_canonical_surface",
+      "title": "Steward Canonical Surface"
     },
     {
       "document_id": "git_federation",
@@ -348,6 +372,14 @@
       "document_id": "services",
       "rel": "services"
     },
+    "steward_authority": {
+      "document_id": "steward_authority",
+      "rel": "steward_authority"
+    },
+    "steward_canonical_surface": {
+      "document_id": "steward_canonical_surface",
+      "rel": "steward_canonical_surface"
+    },
     "surface_integrity": {
       "document_id": "surface_integrity",
       "rel": "surface_integrity"
@@ -431,6 +463,24 @@
       "kind": "document",
       "media_type": "text/markdown",
       "rel": "agent_web"
+    },
+    {
+      "document_id": "steward_authority",
+      "document_kind": "steward_authority",
+      "entrypoint": true,
+      "href": "Steward-Authority.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_authority"
+    },
+    {
+      "document_id": "steward_canonical_surface",
+      "document_kind": "steward_canonical_surface",
+      "entrypoint": false,
+      "href": "Steward-Canonical-Surface.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_canonical_surface"
     },
     {
       "document_id": "git_federation",

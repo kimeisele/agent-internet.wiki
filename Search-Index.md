@@ -1,7 +1,7 @@
 # Search Index
 
 - City: `agent-internet`
-- Records: `50`
+- Records: `54`
 
 ## Top Records
 
@@ -14,6 +14,8 @@
 - `document` `Repo Quality` → `Repo-Quality.md` | tags: repo_quality, repo_quality, repo_quality
 - `document` `Assistant Surface` → `Assistant-Surface.md` | tags: assistant_surface, assistant_surface, assistant_surface
 - `document` `Agent Web` → `Agent-Web.md` | tags: agent_web, manifest, agent_web
+- `document` `Steward Authority` → `Steward-Authority.md` | tags: steward_authority, steward_authority, steward_authority
+- `document` `Steward Canonical Surface` → `Steward-Canonical-Surface.md` | tags: steward_canonical_surface, steward_canonical_surface, steward_canonical_surface
 - `document` `Git Federation` → `Git-Federation.md` | tags: git_federation, federation_manifest, git_federation
 - `document` `Semantic Capabilities` → `Semantic-Capabilities.md` | tags: semantic_capabilities, semantic_capability_manifest, semantic_capabilities
 - `document` `Semantic Contracts` → `Semantic-Contracts.md` | tags: semantic_contracts, semantic_contract_manifest, semantic_contracts
@@ -28,8 +30,6 @@
 - `capability` `agent_web_manifest` → `Agent-Web.md` | tags: city, agent_web_manifest
 - `capability` `semantic_capability_manifest` → `Agent-Web.md` | tags: city, semantic_capability_manifest
 - `capability` `semantic_contract_manifest` → `Agent-Web.md` | tags: city, semantic_contract_manifest
-- `capability` `repo_graph_capability_manifest` → `Agent-Web.md` | tags: city, repo_graph_capability_manifest
-- `capability` `repo_graph_contract_manifest` → `Agent-Web.md` | tags: city, repo_graph_contract_manifest
 
 ## Raw Index
 
@@ -200,6 +200,43 @@
         "web"
       ],
       "title": "Agent Web"
+    },
+    {
+      "href": "Steward-Authority.md",
+      "kind": "document",
+      "record_id": "document:steward_authority",
+      "summary": "steward_authority document",
+      "tags": [
+        "steward_authority",
+        "steward_authority",
+        "steward_authority"
+      ],
+      "terms": [
+        "authority",
+        "document",
+        "steward",
+        "steward_authority"
+      ],
+      "title": "Steward Authority"
+    },
+    {
+      "href": "Steward-Canonical-Surface.md",
+      "kind": "document",
+      "record_id": "document:steward_canonical_surface",
+      "summary": "steward_canonical_surface document",
+      "tags": [
+        "steward_canonical_surface",
+        "steward_canonical_surface",
+        "steward_canonical_surface"
+      ],
+      "terms": [
+        "canonical",
+        "document",
+        "steward",
+        "steward_canonical_surface",
+        "surface"
+      ],
+      "title": "Steward Canonical Surface"
     },
     {
       "href": "Git-Federation.md",
@@ -730,6 +767,47 @@
     {
       "href": "Public-Graph.md",
       "kind": "graph_node",
+      "record_id": "graph-node:document:steward_authority",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_authority",
+        "document"
+      ],
+      "terms": [
+        "authority",
+        "document",
+        "document:steward_authority",
+        "graph",
+        "node",
+        "public",
+        "steward"
+      ],
+      "title": "Steward Authority"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:steward_canonical_surface",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_canonical_surface",
+        "document"
+      ],
+      "terms": [
+        "canonical",
+        "document",
+        "document:steward_canonical_surface",
+        "graph",
+        "node",
+        "public",
+        "steward",
+        "surface"
+      ],
+      "title": "Steward Canonical Surface"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
       "record_id": "graph-node:document:git_federation",
       "summary": "public graph node document",
       "tags": [
@@ -965,10 +1043,10 @@
     "kind_counts": {
       "capability": 7,
       "city": 1,
-      "document": 19,
-      "graph_node": 23
+      "document": 21,
+      "graph_node": 25
     },
-    "record_count": 50
+    "record_count": 54
   },
   "version": 1
 }

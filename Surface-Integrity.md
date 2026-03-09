@@ -1,9 +1,9 @@
 # Surface Integrity
 
 - Status: `healthy`
-- Rendered Pages: `21`
-- Declared Documents: `19`
-- Shared Pages: `19`
+- Rendered Pages: `23`
+- Declared Documents: `21`
+- Shared Pages: `21`
 - Missing Declared Documents: `0`
 - Missing Shared Pages: `0`
 - Empty Pages: `0`
@@ -26,7 +26,7 @@
     "Services.md",
     "_Footer.md"
   ],
-  "declared_document_count": 19,
+  "declared_document_count": 21,
   "declared_documents": [
     "Agent-Web.md",
     "Assistant-Surface.md",
@@ -46,13 +46,15 @@
     "Semantic-Capabilities.md",
     "Semantic-Contracts.md",
     "Services.md",
+    "Steward-Authority.md",
+    "Steward-Canonical-Surface.md",
     "Surface-Integrity.md"
   ],
   "empty_pages": [],
   "missing_declared_documents": [],
   "missing_shared_pages": [],
   "rendered_but_undeclared": [],
-  "rendered_page_count": 21,
+  "rendered_page_count": 23,
   "rendered_pages": [
     "Agent-Web.md",
     "Assistant-Surface.md",
@@ -72,11 +74,13 @@
     "Semantic-Capabilities.md",
     "Semantic-Contracts.md",
     "Services.md",
+    "Steward-Authority.md",
+    "Steward-Canonical-Surface.md",
     "Surface-Integrity.md",
     "_Footer.md",
     "_Sidebar.md"
   ],
-  "shared_page_count": 19,
+  "shared_page_count": 21,
   "shared_pages": [
     "Agent-Web.md",
     "Assistant-Surface.md",
@@ -96,6 +100,8 @@
     "Semantic-Capabilities.md",
     "Semantic-Contracts.md",
     "Services.md",
+    "Steward-Authority.md",
+    "Steward-Canonical-Surface.md",
     "Surface-Integrity.md"
   ],
   "status": "healthy"

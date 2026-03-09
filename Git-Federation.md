@@ -14,6 +14,8 @@
     "Repo-Quality.md",
     "Assistant-Surface.md",
     "Agent-Web.md",
+    "Steward-Authority.md",
+    "Steward-Canonical-Surface.md",
     "Git-Federation.md",
     "Semantic-Capabilities.md",
     "Semantic-Contracts.md",
