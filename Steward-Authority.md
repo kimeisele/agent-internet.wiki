@@ -14,4 +14,4 @@
 - Repo Graph Nodes: `0`
 - Surface Metadata Documents: `0`
 
-No steward authority exports have been imported yet.
+No imported steward-protocol authority exports have been imported yet.

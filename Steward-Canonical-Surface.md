@@ -4,4 +4,4 @@
 - Source Export Version: ``
 - Source Bundle SHA: ``
 
-No imported steward canonical documents are available yet.
+No imported steward-protocol canonical documents are available yet.
