@@ -5,9 +5,9 @@
 - Publication Binding: `steward-public-wiki`
 - Publication Status: `success`
 - Projected From Export: `steward-protocol/canonical_surface`
-- Source Export Version: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
-- Source Export SHA256: `4345b71e820c554d3c1817e9cc460aa7c79aba2b9efe3fb1347c9796f21c6e25`
-- Authority Bundle Source SHA: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
+- Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
+- Source Export SHA256: `d9dee6313164e8a41e4ae6627dd04e0dc6f451ac2e545cdc6b0db9e089bc0f05`
+- Authority Bundle Source SHA: `0b42dd77b871dbab4687805569539ec8fd13257f`
 - Imported Export Count: `5`
 - Declared Source Documents: `8`
 - Public Summary Records: `8`
@@ -18,11 +18,11 @@ This page is rendered from imported steward source-authority artifacts.
 
 ## Imported Authority Exports
 
-- `canonical_surface` → `.authority-exports/canonical-surface.json` (`bd48a67ceb6b262a4a562b3c451dd899f2a94f64`)
-- `public_summary_registry` → `.authority-exports/public-summary-registry.json` (`bd48a67ceb6b262a4a562b3c451dd899f2a94f64`)
-- `repo_graph` → `.authority-exports/repo-graph.json` (`bd48a67ceb6b262a4a562b3c451dd899f2a94f64`)
-- `source_surface_registry` → `.authority-exports/source-surface-registry.json` (`bd48a67ceb6b262a4a562b3c451dd899f2a94f64`)
-- `surface_metadata` → `.authority-exports/surface-metadata.json` (`bd48a67ceb6b262a4a562b3c451dd899f2a94f64`)
+- `canonical_surface` → `.authority-exports/canonical-surface.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
+- `public_summary_registry` → `.authority-exports/public-summary-registry.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
+- `repo_graph` → `.authority-exports/repo-graph.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
+- `source_surface_registry` → `.authority-exports/source-surface-registry.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
+- `surface_metadata` → `.authority-exports/surface-metadata.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
 
 ## Public Summaries
 

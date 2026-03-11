@@ -1,8 +1,8 @@
 # Agent World Canonical Surface
 
 - Source Repo: `agent-world`
-- Source Export Version: `a89d0e07ef9f`
-- Source Bundle SHA: `a89d0e07ef9fa2f727380e5ef2897828b4c16119`
+- Source Export Version: `536e07b2dce3`
+- Source Bundle SHA: `536e07b2dce3342ade99eaf03d4184388e92a2e5`
 
 This page is rendered from imported agent world `canonical_surface` authority artifacts.
 

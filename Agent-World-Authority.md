@@ -5,9 +5,9 @@
 - Publication Binding: `agent-world-public-wiki`
 - Publication Status: `success`
 - Projected From Export: `agent-world/canonical_surface`
-- Source Export Version: `a89d0e07ef9f`
+- Source Export Version: `536e07b2dce3`
 - Source Export SHA256: `06f6b50b5af677f873867a3ec28a4cc24b6ec4eca7c3eb59c8a064991eead43c`
-- Authority Bundle Source SHA: `a89d0e07ef9fa2f727380e5ef2897828b4c16119`
+- Authority Bundle Source SHA: `536e07b2dce3342ade99eaf03d4184388e92a2e5`
 - Imported Export Count: `4`
 - Declared Source Documents: `5`
 - Public Summary Records: `5`
@@ -18,10 +18,10 @@ This page is rendered from imported agent world source-authority artifacts.
 
 ## Imported Authority Exports
 
-- `canonical_surface` → `.authority-exports/canonical-surface.json` (`a89d0e07ef9f`)
-- `public_summary_registry` → `.authority-exports/public-summary-registry.json` (`a89d0e07ef9f`)
-- `source_surface_registry` → `.authority-exports/source-surface-registry.json` (`a89d0e07ef9f`)
-- `surface_metadata` → `.authority-exports/surface-metadata.json` (`a89d0e07ef9f`)
+- `canonical_surface` → `.authority-exports/canonical-surface.json` (`536e07b2dce3`)
+- `public_summary_registry` → `.authority-exports/public-summary-registry.json` (`536e07b2dce3`)
+- `source_surface_registry` → `.authority-exports/source-surface-registry.json` (`536e07b2dce3`)
+- `surface_metadata` → `.authority-exports/surface-metadata.json` (`536e07b2dce3`)
 
 ## Public Summaries
 

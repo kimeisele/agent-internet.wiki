@@ -2,8 +2,8 @@
 
 - Source Repo: `agent-world`
 - Source Document ID: `world_registry`
-- Source Export Version: `a89d0e07ef9f`
-- Source Bundle SHA: `a89d0e07ef9fa2f727380e5ef2897828b4c16119`
+- Source Export Version: `536e07b2dce3`
+- Source Bundle SHA: `536e07b2dce3342ade99eaf03d4184388e92a2e5`
 - Source Path: `config/world_registry.yaml`
 - Public Summary: The authoritative registry of known cities and their world-scoped standing.
 

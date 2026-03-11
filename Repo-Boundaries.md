@@ -2,8 +2,8 @@
 
 - Source Repo: `agent-world`
 - Source Document ID: `repo_boundaries`
-- Source Export Version: `a89d0e07ef9f`
-- Source Bundle SHA: `a89d0e07ef9fa2f727380e5ef2897828b4c16119`
+- Source Export Version: `536e07b2dce3`
+- Source Bundle SHA: `536e07b2dce3342ade99eaf03d4184388e92a2e5`
 - Source Path: `docs/REPO_BOUNDARIES.md`
 - Public Summary: The verified responsibility split across steward-protocol, agent-world, agent-city, agent-internet, and steward.
 

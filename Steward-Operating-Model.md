@@ -2,8 +2,8 @@
 
 - Source Repo: `steward-protocol`
 - Source Document ID: `steward_operating_model`
-- Source Export Version: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
-- Source Bundle SHA: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
+- Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
+- Source Bundle SHA: `0b42dd77b871dbab4687805569539ec8fd13257f`
 - Source Path: `STEWARD.md`
 - Public Summary: Operating-model reference for stewardship roles, responsibilities, and coordination.
 

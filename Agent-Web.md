@@ -36,6 +36,16 @@
 - `steward_protocols` → `Protocols.md` (source_authority_document, entrypoint=False)
 - `steward_architecture` → `Architecture.md` (source_authority_document, entrypoint=False)
 - `steward_kernel` → `Kernel.md` (source_authority_document, entrypoint=False)
+- `steward_authority` → `Steward-Authority.md` (steward_authority, entrypoint=True)
+- `steward_canonical_surface` → `Steward-Canonical-Surface.md` (steward_canonical_surface, entrypoint=False)
+- `steward_readme` → `Start-Here.md` (source_authority_document, entrypoint=True)
+- `steward_index` → `Index.md` (source_authority_document, entrypoint=False)
+- `steward_constitution` → `Constitution.md` (source_authority_document, entrypoint=False)
+- `steward_agi_manifesto` → `AGI-Manifesto.md` (source_authority_document, entrypoint=False)
+- `steward_steward_operating_model` → `Steward-Operating-Model.md` (source_authority_document, entrypoint=False)
+- `steward_protocols` → `Protocols.md` (source_authority_document, entrypoint=False)
+- `steward_architecture` → `Architecture.md` (source_authority_document, entrypoint=False)
+- `steward_kernel` → `Kernel.md` (source_authority_document, entrypoint=False)
 - `git_federation` → `Git-Federation.md` (federation_manifest, entrypoint=False)
 - `semantic_capabilities` → `Semantic-Capabilities.md` (semantic_capability_manifest, entrypoint=True)
 - `semantic_contracts` → `Semantic-Contracts.md` (semantic_contract_manifest, entrypoint=True)
@@ -87,6 +97,16 @@
 - `agent_world_world_policies` → `World-Policies.md` [document]
 - `agent_world_repo_boundaries` → `Repo-Boundaries.md` [document]
 - `agent_world_cross_repo_roadmap` → `Cross-Repo-Roadmap.md` [document]
+- `steward_authority` → `Steward-Authority.md` [document]
+- `steward_canonical_surface` → `Steward-Canonical-Surface.md` [document]
+- `steward_readme` → `Start-Here.md` [document]
+- `steward_index` → `Index.md` [document]
+- `steward_constitution` → `Constitution.md` [document]
+- `steward_agi_manifesto` → `AGI-Manifesto.md` [document]
+- `steward_steward_operating_model` → `Steward-Operating-Model.md` [document]
+- `steward_protocols` → `Protocols.md` [document]
+- `steward_architecture` → `Architecture.md` [document]
+- `steward_kernel` → `Kernel.md` [document]
 - `steward_authority` → `Steward-Authority.md` [document]
 - `steward_canonical_surface` → `Steward-Canonical-Surface.md` [document]
 - `steward_readme` → `Start-Here.md` [document]
@@ -268,6 +288,96 @@
       "media_type": "text/markdown",
       "rel": "agent_world_cross_repo_roadmap",
       "title": "Cross Repo Roadmap"
+    },
+    {
+      "document_id": "steward_authority",
+      "entrypoint": true,
+      "href": "Steward-Authority.md",
+      "kind": "steward_authority",
+      "media_type": "text/markdown",
+      "rel": "steward_authority",
+      "title": "Steward Authority"
+    },
+    {
+      "document_id": "steward_canonical_surface",
+      "entrypoint": false,
+      "href": "Steward-Canonical-Surface.md",
+      "kind": "steward_canonical_surface",
+      "media_type": "text/markdown",
+      "rel": "steward_canonical_surface",
+      "title": "Steward Canonical Surface"
+    },
+    {
+      "document_id": "steward_readme",
+      "entrypoint": true,
+      "href": "Start-Here.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_readme",
+      "title": "Start Here"
+    },
+    {
+      "document_id": "steward_index",
+      "entrypoint": false,
+      "href": "Index.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_index",
+      "title": "Index"
+    },
+    {
+      "document_id": "steward_constitution",
+      "entrypoint": false,
+      "href": "Constitution.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_constitution",
+      "title": "Constitution"
+    },
+    {
+      "document_id": "steward_agi_manifesto",
+      "entrypoint": false,
+      "href": "AGI-Manifesto.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_agi_manifesto",
+      "title": "AGI Manifesto"
+    },
+    {
+      "document_id": "steward_steward_operating_model",
+      "entrypoint": false,
+      "href": "Steward-Operating-Model.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_steward_operating_model",
+      "title": "Steward Operating Model"
+    },
+    {
+      "document_id": "steward_protocols",
+      "entrypoint": false,
+      "href": "Protocols.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_protocols",
+      "title": "Protocols"
+    },
+    {
+      "document_id": "steward_architecture",
+      "entrypoint": false,
+      "href": "Architecture.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_architecture",
+      "title": "Architecture"
+    },
+    {
+      "document_id": "steward_kernel",
+      "entrypoint": false,
+      "href": "Kernel.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_kernel",
+      "title": "Kernel"
     },
     {
       "document_id": "steward_authority",
@@ -666,6 +776,96 @@
       "kind": "document",
       "media_type": "text/markdown",
       "rel": "agent_world_cross_repo_roadmap"
+    },
+    {
+      "document_id": "steward_authority",
+      "document_kind": "steward_authority",
+      "entrypoint": true,
+      "href": "Steward-Authority.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_authority"
+    },
+    {
+      "document_id": "steward_canonical_surface",
+      "document_kind": "steward_canonical_surface",
+      "entrypoint": false,
+      "href": "Steward-Canonical-Surface.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_canonical_surface"
+    },
+    {
+      "document_id": "steward_readme",
+      "document_kind": "source_authority_document",
+      "entrypoint": true,
+      "href": "Start-Here.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_readme"
+    },
+    {
+      "document_id": "steward_index",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Index.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_index"
+    },
+    {
+      "document_id": "steward_constitution",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Constitution.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_constitution"
+    },
+    {
+      "document_id": "steward_agi_manifesto",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "AGI-Manifesto.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_agi_manifesto"
+    },
+    {
+      "document_id": "steward_steward_operating_model",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Steward-Operating-Model.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_steward_operating_model"
+    },
+    {
+      "document_id": "steward_protocols",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Protocols.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_protocols"
+    },
+    {
+      "document_id": "steward_architecture",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Architecture.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_architecture"
+    },
+    {
+      "document_id": "steward_kernel",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Kernel.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_kernel"
     },
     {
       "document_id": "steward_authority",

@@ -2,8 +2,8 @@
 
 - Source Repo: `steward-protocol`
 - Source Document ID: `constitution`
-- Source Export Version: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
-- Source Bundle SHA: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
+- Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
+- Source Bundle SHA: `0b42dd77b871dbab4687805569539ec8fd13257f`
 - Source Path: `CONSTITUTION.md`
 - Public Summary: Supreme governance document defining identity, audit, boundary, and transparency requirements.
 
