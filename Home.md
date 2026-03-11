@@ -8,10 +8,10 @@
 - Known Cities: `0`
 - Services: `0`
 - Routes: `0`
-- Agent World Projection Status: `blocked`
-- Agent World Source Export Version: ``
-- Agent World Canonical Docs: `0`
-- Steward Projection Status: `blocked`
-- Steward Source Export Version: ``
-- Steward Canonical Docs: `0`
+- Agent World Projection Status: `stale`
+- Agent World Source Export Version: `a89d0e07ef9f`
+- Agent World Canonical Docs: `5`
+- Steward Projection Status: `stale`
+- Steward Source Export Version: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
+- Steward Canonical Docs: `8`
 <!-- AGENT_INTERNET_SUMMARY_END -->

@@ -2,8 +2,8 @@
 
 - City: `agent-internet`
 - Root Node: `city:agent-internet`
-- Nodes: `27`
-- Edges: `62`
+- Nodes: `40`
+- Edges: `90`
 
 ## Nodes
 
@@ -20,13 +20,13 @@
 - `document:agent_web` (document) → `Agent Web`
 - `document:agent_world_authority` (document) → `Agent World Authority`
 - `document:agent_world_canonical_surface` (document) → `Agent World Canonical Surface`
+- `document:agent_world_world_constitution` (document) → `World Constitution`
+- `document:agent_world_world_registry` (document) → `World Registry`
+- `document:agent_world_world_policies` (document) → `World Policies`
+- `document:agent_world_repo_boundaries` (document) → `Repo Boundaries`
+- `document:agent_world_cross_repo_roadmap` (document) → `Cross Repo Roadmap`
 - `document:steward_authority` (document) → `Steward Authority`
 - `document:steward_canonical_surface` (document) → `Steward Canonical Surface`
-- `document:git_federation` (document) → `Git Federation`
-- `document:semantic_capabilities` (document) → `Semantic Capabilities`
-- `document:semantic_contracts` (document) → `Semantic Contracts`
-- `document:repo_graph_capabilities` (document) → `Repo Graph Capabilities`
-- `document:repo_graph_contracts` (document) → `Repo Graph Contracts`
 
 ## Edges
 
@@ -58,8 +58,8 @@
 - `links_to`: `document:agent_web` → `document:agent_world_authority`
 - `publishes_document`: `city:agent-internet` → `document:agent_world_canonical_surface`
 - `links_to`: `document:agent_web` → `document:agent_world_canonical_surface`
-- `publishes_document`: `city:agent-internet` → `document:steward_authority`
-- `entrypoint`: `city:agent-internet` → `document:steward_authority`
+- `publishes_document`: `city:agent-internet` → `document:agent_world_world_constitution`
+- `entrypoint`: `city:agent-internet` → `document:agent_world_world_constitution`
 
 ## Raw Graph
 
@@ -235,6 +235,72 @@
       "target_id": "document:agent_world_canonical_surface"
     },
     {
+      "edge_id": "publishes_document:city:agent-internet->document:agent_world_world_constitution",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_world_world_constitution"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:agent_world_world_constitution",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_world_world_constitution"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:agent_world_world_constitution",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:agent_world_world_constitution"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:agent_world_world_registry",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_world_world_registry"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:agent_world_world_registry",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:agent_world_world_registry"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:agent_world_world_policies",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_world_world_policies"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:agent_world_world_policies",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:agent_world_world_policies"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:agent_world_repo_boundaries",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_world_repo_boundaries"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:agent_world_repo_boundaries",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:agent_world_repo_boundaries"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:agent_world_cross_repo_roadmap",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:agent_world_cross_repo_roadmap"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:agent_world_cross_repo_roadmap",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:agent_world_cross_repo_roadmap"
+    },
+    {
       "edge_id": "publishes_document:city:agent-internet->document:steward_authority",
       "kind": "publishes_document",
       "source_id": "city:agent-internet",
@@ -263,6 +329,108 @@
       "kind": "links_to",
       "source_id": "document:agent_web",
       "target_id": "document:steward_canonical_surface"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:steward_readme",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:steward_readme"
+    },
+    {
+      "edge_id": "entrypoint:city:agent-internet->document:steward_readme",
+      "kind": "entrypoint",
+      "source_id": "city:agent-internet",
+      "target_id": "document:steward_readme"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:steward_readme",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:steward_readme"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:steward_index",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:steward_index"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:steward_index",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:steward_index"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:steward_constitution",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:steward_constitution"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:steward_constitution",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:steward_constitution"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:steward_agi_manifesto",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:steward_agi_manifesto"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:steward_agi_manifesto",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:steward_agi_manifesto"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:steward_steward_operating_model",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:steward_steward_operating_model"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:steward_steward_operating_model",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:steward_steward_operating_model"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:steward_protocols",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:steward_protocols"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:steward_protocols",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:steward_protocols"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:steward_architecture",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:steward_architecture"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:steward_architecture",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:steward_architecture"
+    },
+    {
+      "edge_id": "publishes_document:city:agent-internet->document:steward_kernel",
+      "kind": "publishes_document",
+      "source_id": "city:agent-internet",
+      "target_id": "document:steward_kernel"
+    },
+    {
+      "edge_id": "links_to:document:agent_web->document:steward_kernel",
+      "kind": "links_to",
+      "source_id": "document:agent_web",
+      "target_id": "document:steward_kernel"
     },
     {
       "edge_id": "publishes_document:city:agent-internet->document:git_federation",
@@ -542,6 +710,46 @@
       "node_id": "document:agent_world_canonical_surface"
     },
     {
+      "document_kind": "source_authority_document",
+      "entrypoint": true,
+      "href": "World-Constitution.md",
+      "kind": "document",
+      "label": "World Constitution",
+      "node_id": "document:agent_world_world_constitution"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "World-Registry.md",
+      "kind": "document",
+      "label": "World Registry",
+      "node_id": "document:agent_world_world_registry"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "World-Policies.md",
+      "kind": "document",
+      "label": "World Policies",
+      "node_id": "document:agent_world_world_policies"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Repo-Boundaries.md",
+      "kind": "document",
+      "label": "Repo Boundaries",
+      "node_id": "document:agent_world_repo_boundaries"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Cross-Repo-Roadmap.md",
+      "kind": "document",
+      "label": "Cross Repo Roadmap",
+      "node_id": "document:agent_world_cross_repo_roadmap"
+    },
+    {
       "document_kind": "steward_authority",
       "entrypoint": true,
       "href": "Steward-Authority.md",
@@ -556,6 +764,70 @@
       "kind": "document",
       "label": "Steward Canonical Surface",
       "node_id": "document:steward_canonical_surface"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": true,
+      "href": "Start-Here.md",
+      "kind": "document",
+      "label": "Start Here",
+      "node_id": "document:steward_readme"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Index.md",
+      "kind": "document",
+      "label": "Index",
+      "node_id": "document:steward_index"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Constitution.md",
+      "kind": "document",
+      "label": "Constitution",
+      "node_id": "document:steward_constitution"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "AGI-Manifesto.md",
+      "kind": "document",
+      "label": "AGI Manifesto",
+      "node_id": "document:steward_agi_manifesto"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Steward-Operating-Model.md",
+      "kind": "document",
+      "label": "Steward Operating Model",
+      "node_id": "document:steward_steward_operating_model"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Protocols.md",
+      "kind": "document",
+      "label": "Protocols",
+      "node_id": "document:steward_protocols"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Architecture.md",
+      "kind": "document",
+      "label": "Architecture",
+      "node_id": "document:steward_architecture"
+    },
+    {
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Kernel.md",
+      "kind": "document",
+      "label": "Kernel",
+      "node_id": "document:steward_kernel"
     },
     {
       "document_kind": "federation_manifest",
@@ -654,8 +926,8 @@
   ],
   "root_node_id": "city:agent-internet",
   "stats": {
-    "edge_count": 62,
-    "node_count": 27
+    "edge_count": 90,
+    "node_count": 40
   },
   "version": 1
 }

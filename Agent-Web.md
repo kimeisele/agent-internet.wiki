@@ -21,8 +21,21 @@
 - `agent_web` → `Agent-Web.md` (manifest, entrypoint=True)
 - `agent_world_authority` → `Agent-World-Authority.md` (agent_world_authority, entrypoint=True)
 - `agent_world_canonical_surface` → `Agent-World-Canonical-Surface.md` (agent_world_canonical_surface, entrypoint=False)
+- `agent_world_world_constitution` → `World-Constitution.md` (source_authority_document, entrypoint=True)
+- `agent_world_world_registry` → `World-Registry.md` (source_authority_document, entrypoint=False)
+- `agent_world_world_policies` → `World-Policies.md` (source_authority_document, entrypoint=False)
+- `agent_world_repo_boundaries` → `Repo-Boundaries.md` (source_authority_document, entrypoint=False)
+- `agent_world_cross_repo_roadmap` → `Cross-Repo-Roadmap.md` (source_authority_document, entrypoint=False)
 - `steward_authority` → `Steward-Authority.md` (steward_authority, entrypoint=True)
 - `steward_canonical_surface` → `Steward-Canonical-Surface.md` (steward_canonical_surface, entrypoint=False)
+- `steward_readme` → `Start-Here.md` (source_authority_document, entrypoint=True)
+- `steward_index` → `Index.md` (source_authority_document, entrypoint=False)
+- `steward_constitution` → `Constitution.md` (source_authority_document, entrypoint=False)
+- `steward_agi_manifesto` → `AGI-Manifesto.md` (source_authority_document, entrypoint=False)
+- `steward_steward_operating_model` → `Steward-Operating-Model.md` (source_authority_document, entrypoint=False)
+- `steward_protocols` → `Protocols.md` (source_authority_document, entrypoint=False)
+- `steward_architecture` → `Architecture.md` (source_authority_document, entrypoint=False)
+- `steward_kernel` → `Kernel.md` (source_authority_document, entrypoint=False)
 - `git_federation` → `Git-Federation.md` (federation_manifest, entrypoint=False)
 - `semantic_capabilities` → `Semantic-Capabilities.md` (semantic_capability_manifest, entrypoint=True)
 - `semantic_contracts` → `Semantic-Contracts.md` (semantic_contract_manifest, entrypoint=True)
@@ -44,7 +57,9 @@
 - `federation_status` → `federation_status` / `federation_status`
 - `assistant_surface` → `assistant_surface` / `assistant_surface`
 - `agent_world_authority` → `agent_world_authority` / `agent_world_authority`
+- `agent_world_world_constitution` → `agent_world_world_constitution` / `agent_world_world_constitution`
 - `steward_authority` → `steward_authority` / `steward_authority`
+- `steward_readme` → `steward_readme` / `steward_readme`
 - `semantic_capabilities` → `semantic_capabilities` / `semantic_capabilities`
 - `semantic_contracts` → `semantic_contracts` / `semantic_contracts`
 - `repo_graph_capabilities` → `repo_graph_capabilities` / `repo_graph_capabilities`
@@ -67,8 +82,21 @@
 - `agent_web` → `Agent-Web.md` [document]
 - `agent_world_authority` → `Agent-World-Authority.md` [document]
 - `agent_world_canonical_surface` → `Agent-World-Canonical-Surface.md` [document]
+- `agent_world_world_constitution` → `World-Constitution.md` [document]
+- `agent_world_world_registry` → `World-Registry.md` [document]
+- `agent_world_world_policies` → `World-Policies.md` [document]
+- `agent_world_repo_boundaries` → `Repo-Boundaries.md` [document]
+- `agent_world_cross_repo_roadmap` → `Cross-Repo-Roadmap.md` [document]
 - `steward_authority` → `Steward-Authority.md` [document]
 - `steward_canonical_surface` → `Steward-Canonical-Surface.md` [document]
+- `steward_readme` → `Start-Here.md` [document]
+- `steward_index` → `Index.md` [document]
+- `steward_constitution` → `Constitution.md` [document]
+- `steward_agi_manifesto` → `AGI-Manifesto.md` [document]
+- `steward_steward_operating_model` → `Steward-Operating-Model.md` [document]
+- `steward_protocols` → `Protocols.md` [document]
+- `steward_architecture` → `Architecture.md` [document]
+- `steward_kernel` → `Kernel.md` [document]
 - `git_federation` → `Git-Federation.md` [document]
 - `semantic_capabilities` → `Semantic-Capabilities.md` [document]
 - `semantic_contracts` → `Semantic-Contracts.md` [document]
@@ -197,6 +225,51 @@
       "title": "Agent World Canonical Surface"
     },
     {
+      "document_id": "agent_world_world_constitution",
+      "entrypoint": true,
+      "href": "World-Constitution.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_world_constitution",
+      "title": "World Constitution"
+    },
+    {
+      "document_id": "agent_world_world_registry",
+      "entrypoint": false,
+      "href": "World-Registry.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_world_registry",
+      "title": "World Registry"
+    },
+    {
+      "document_id": "agent_world_world_policies",
+      "entrypoint": false,
+      "href": "World-Policies.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_world_policies",
+      "title": "World Policies"
+    },
+    {
+      "document_id": "agent_world_repo_boundaries",
+      "entrypoint": false,
+      "href": "Repo-Boundaries.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_repo_boundaries",
+      "title": "Repo Boundaries"
+    },
+    {
+      "document_id": "agent_world_cross_repo_roadmap",
+      "entrypoint": false,
+      "href": "Cross-Repo-Roadmap.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_cross_repo_roadmap",
+      "title": "Cross Repo Roadmap"
+    },
+    {
       "document_id": "steward_authority",
       "entrypoint": true,
       "href": "Steward-Authority.md",
@@ -213,6 +286,78 @@
       "media_type": "text/markdown",
       "rel": "steward_canonical_surface",
       "title": "Steward Canonical Surface"
+    },
+    {
+      "document_id": "steward_readme",
+      "entrypoint": true,
+      "href": "Start-Here.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_readme",
+      "title": "Start Here"
+    },
+    {
+      "document_id": "steward_index",
+      "entrypoint": false,
+      "href": "Index.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_index",
+      "title": "Index"
+    },
+    {
+      "document_id": "steward_constitution",
+      "entrypoint": false,
+      "href": "Constitution.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_constitution",
+      "title": "Constitution"
+    },
+    {
+      "document_id": "steward_agi_manifesto",
+      "entrypoint": false,
+      "href": "AGI-Manifesto.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_agi_manifesto",
+      "title": "AGI Manifesto"
+    },
+    {
+      "document_id": "steward_steward_operating_model",
+      "entrypoint": false,
+      "href": "Steward-Operating-Model.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_steward_operating_model",
+      "title": "Steward Operating Model"
+    },
+    {
+      "document_id": "steward_protocols",
+      "entrypoint": false,
+      "href": "Protocols.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_protocols",
+      "title": "Protocols"
+    },
+    {
+      "document_id": "steward_architecture",
+      "entrypoint": false,
+      "href": "Architecture.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_architecture",
+      "title": "Architecture"
+    },
+    {
+      "document_id": "steward_kernel",
+      "entrypoint": false,
+      "href": "Kernel.md",
+      "kind": "source_authority_document",
+      "media_type": "text/markdown",
+      "rel": "steward_kernel",
+      "title": "Kernel"
     },
     {
       "document_id": "git_federation",
@@ -319,6 +464,10 @@
       "document_id": "agent_world_authority",
       "rel": "agent_world_authority"
     },
+    "agent_world_world_constitution": {
+      "document_id": "agent_world_world_constitution",
+      "rel": "agent_world_world_constitution"
+    },
     "assistant_surface": {
       "document_id": "assistant_surface",
       "rel": "assistant_surface"
@@ -370,6 +519,10 @@
     "steward_authority": {
       "document_id": "steward_authority",
       "rel": "steward_authority"
+    },
+    "steward_readme": {
+      "document_id": "steward_readme",
+      "rel": "steward_readme"
     }
   },
   "identity": {
@@ -470,6 +623,51 @@
       "rel": "agent_world_canonical_surface"
     },
     {
+      "document_id": "agent_world_world_constitution",
+      "document_kind": "source_authority_document",
+      "entrypoint": true,
+      "href": "World-Constitution.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_world_constitution"
+    },
+    {
+      "document_id": "agent_world_world_registry",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "World-Registry.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_world_registry"
+    },
+    {
+      "document_id": "agent_world_world_policies",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "World-Policies.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_world_policies"
+    },
+    {
+      "document_id": "agent_world_repo_boundaries",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Repo-Boundaries.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_repo_boundaries"
+    },
+    {
+      "document_id": "agent_world_cross_repo_roadmap",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Cross-Repo-Roadmap.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "agent_world_cross_repo_roadmap"
+    },
+    {
       "document_id": "steward_authority",
       "document_kind": "steward_authority",
       "entrypoint": true,
@@ -486,6 +684,78 @@
       "kind": "document",
       "media_type": "text/markdown",
       "rel": "steward_canonical_surface"
+    },
+    {
+      "document_id": "steward_readme",
+      "document_kind": "source_authority_document",
+      "entrypoint": true,
+      "href": "Start-Here.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_readme"
+    },
+    {
+      "document_id": "steward_index",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Index.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_index"
+    },
+    {
+      "document_id": "steward_constitution",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Constitution.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_constitution"
+    },
+    {
+      "document_id": "steward_agi_manifesto",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "AGI-Manifesto.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_agi_manifesto"
+    },
+    {
+      "document_id": "steward_steward_operating_model",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Steward-Operating-Model.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_steward_operating_model"
+    },
+    {
+      "document_id": "steward_protocols",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Protocols.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_protocols"
+    },
+    {
+      "document_id": "steward_architecture",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Architecture.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_architecture"
+    },
+    {
+      "document_id": "steward_kernel",
+      "document_kind": "source_authority_document",
+      "entrypoint": false,
+      "href": "Kernel.md",
+      "kind": "document",
+      "media_type": "text/markdown",
+      "rel": "steward_kernel"
     },
     {
       "document_id": "git_federation",

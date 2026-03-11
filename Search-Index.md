@@ -1,7 +1,7 @@
 # Search Index
 
 - City: `agent-internet`
-- Records: `58`
+- Records: `84`
 
 ## Top Records
 
@@ -16,20 +16,20 @@
 - `document` `Agent Web` → `Agent-Web.md` | tags: agent_web, manifest, agent_web
 - `document` `Agent World Authority` → `Agent-World-Authority.md` | tags: agent_world_authority, agent_world_authority, agent_world_authority
 - `document` `Agent World Canonical Surface` → `Agent-World-Canonical-Surface.md` | tags: agent_world_canonical_surface, agent_world_canonical_surface, agent_world_canonical_surface
+- `document` `World Constitution` → `World-Constitution.md` | tags: agent_world_world_constitution, source_authority_document, agent_world_world_constitution
+- `document` `World Registry` → `World-Registry.md` | tags: agent_world_world_registry, source_authority_document, agent_world_world_registry
+- `document` `World Policies` → `World-Policies.md` | tags: agent_world_world_policies, source_authority_document, agent_world_world_policies
+- `document` `Repo Boundaries` → `Repo-Boundaries.md` | tags: agent_world_repo_boundaries, source_authority_document, agent_world_repo_boundaries
+- `document` `Cross Repo Roadmap` → `Cross-Repo-Roadmap.md` | tags: agent_world_cross_repo_roadmap, source_authority_document, agent_world_cross_repo_roadmap
 - `document` `Steward Authority` → `Steward-Authority.md` | tags: steward_authority, steward_authority, steward_authority
 - `document` `Steward Canonical Surface` → `Steward-Canonical-Surface.md` | tags: steward_canonical_surface, steward_canonical_surface, steward_canonical_surface
-- `document` `Git Federation` → `Git-Federation.md` | tags: git_federation, federation_manifest, git_federation
-- `document` `Semantic Capabilities` → `Semantic-Capabilities.md` | tags: semantic_capabilities, semantic_capability_manifest, semantic_capabilities
-- `document` `Semantic Contracts` → `Semantic-Contracts.md` | tags: semantic_contracts, semantic_contract_manifest, semantic_contracts
-- `document` `Repo Graph Capabilities` → `Repo-Graph-Capabilities.md` | tags: repo_graph_capabilities, repo_graph_capability_manifest, repo_graph_capabilities
-- `document` `Repo Graph Contracts` → `Repo-Graph-Contracts.md` | tags: repo_graph_contracts, repo_graph_contract_manifest, repo_graph_contracts
-- `document` `Public Graph` → `Public-Graph.md` | tags: public_graph, public_graph, public_graph
-- `document` `Search Index` → `Search-Index.md` | tags: search_index, search_index, search_index
-- `document` `Services` → `Services.md` | tags: services, service_index, services
-- `document` `Routes` → `Routes.md` | tags: routes, route_index, routes
-- `document` `Cities` → `Cities.md` | tags: cities, city_index, cities
-- `document` `Lineage` → `Lineage.md` | tags: lineage, lineage, lineage
-- `capability` `agent_web_manifest` → `Agent-Web.md` | tags: city, agent_web_manifest
+- `document` `Start Here` → `Start-Here.md` | tags: steward_readme, source_authority_document, steward_readme
+- `document` `Index` → `Index.md` | tags: steward_index, source_authority_document, steward_index
+- `document` `Constitution` → `Constitution.md` | tags: steward_constitution, source_authority_document, steward_constitution
+- `document` `AGI Manifesto` → `AGI-Manifesto.md` | tags: steward_agi_manifesto, source_authority_document, steward_agi_manifesto
+- `document` `Steward Operating Model` → `Steward-Operating-Model.md` | tags: steward_steward_operating_model, source_authority_document, steward_steward_operating_model
+- `document` `Protocols` → `Protocols.md` | tags: steward_protocols, source_authority_document, steward_protocols
+- `document` `Architecture` → `Architecture.md` | tags: steward_architecture, source_authority_document, steward_architecture
 
 ## Raw Index
 
@@ -241,6 +241,102 @@
       "title": "Agent World Canonical Surface"
     },
     {
+      "href": "World-Constitution.md",
+      "kind": "document",
+      "record_id": "document:agent_world_world_constitution",
+      "summary": "source_authority_document document",
+      "tags": [
+        "agent_world_world_constitution",
+        "source_authority_document",
+        "agent_world_world_constitution"
+      ],
+      "terms": [
+        "agent_world_world_constitution",
+        "constitution",
+        "document",
+        "source_authority_document",
+        "world"
+      ],
+      "title": "World Constitution"
+    },
+    {
+      "href": "World-Registry.md",
+      "kind": "document",
+      "record_id": "document:agent_world_world_registry",
+      "summary": "source_authority_document document",
+      "tags": [
+        "agent_world_world_registry",
+        "source_authority_document",
+        "agent_world_world_registry"
+      ],
+      "terms": [
+        "agent_world_world_registry",
+        "document",
+        "registry",
+        "source_authority_document",
+        "world"
+      ],
+      "title": "World Registry"
+    },
+    {
+      "href": "World-Policies.md",
+      "kind": "document",
+      "record_id": "document:agent_world_world_policies",
+      "summary": "source_authority_document document",
+      "tags": [
+        "agent_world_world_policies",
+        "source_authority_document",
+        "agent_world_world_policies"
+      ],
+      "terms": [
+        "agent_world_world_policies",
+        "document",
+        "policies",
+        "source_authority_document",
+        "world"
+      ],
+      "title": "World Policies"
+    },
+    {
+      "href": "Repo-Boundaries.md",
+      "kind": "document",
+      "record_id": "document:agent_world_repo_boundaries",
+      "summary": "source_authority_document document",
+      "tags": [
+        "agent_world_repo_boundaries",
+        "source_authority_document",
+        "agent_world_repo_boundaries"
+      ],
+      "terms": [
+        "agent_world_repo_boundaries",
+        "boundaries",
+        "document",
+        "repo",
+        "source_authority_document"
+      ],
+      "title": "Repo Boundaries"
+    },
+    {
+      "href": "Cross-Repo-Roadmap.md",
+      "kind": "document",
+      "record_id": "document:agent_world_cross_repo_roadmap",
+      "summary": "source_authority_document document",
+      "tags": [
+        "agent_world_cross_repo_roadmap",
+        "source_authority_document",
+        "agent_world_cross_repo_roadmap"
+      ],
+      "terms": [
+        "agent_world_cross_repo_roadmap",
+        "cross",
+        "document",
+        "repo",
+        "roadmap",
+        "source_authority_document"
+      ],
+      "title": "Cross Repo Roadmap"
+    },
+    {
       "href": "Steward-Authority.md",
       "kind": "document",
       "record_id": "document:steward_authority",
@@ -276,6 +372,154 @@
         "surface"
       ],
       "title": "Steward Canonical Surface"
+    },
+    {
+      "href": "Start-Here.md",
+      "kind": "document",
+      "record_id": "document:steward_readme",
+      "summary": "source_authority_document document",
+      "tags": [
+        "steward_readme",
+        "source_authority_document",
+        "steward_readme"
+      ],
+      "terms": [
+        "document",
+        "here",
+        "source_authority_document",
+        "start",
+        "steward_readme"
+      ],
+      "title": "Start Here"
+    },
+    {
+      "href": "Index.md",
+      "kind": "document",
+      "record_id": "document:steward_index",
+      "summary": "source_authority_document document",
+      "tags": [
+        "steward_index",
+        "source_authority_document",
+        "steward_index"
+      ],
+      "terms": [
+        "document",
+        "index",
+        "source_authority_document",
+        "steward_index"
+      ],
+      "title": "Index"
+    },
+    {
+      "href": "Constitution.md",
+      "kind": "document",
+      "record_id": "document:steward_constitution",
+      "summary": "source_authority_document document",
+      "tags": [
+        "steward_constitution",
+        "source_authority_document",
+        "steward_constitution"
+      ],
+      "terms": [
+        "constitution",
+        "document",
+        "source_authority_document",
+        "steward_constitution"
+      ],
+      "title": "Constitution"
+    },
+    {
+      "href": "AGI-Manifesto.md",
+      "kind": "document",
+      "record_id": "document:steward_agi_manifesto",
+      "summary": "source_authority_document document",
+      "tags": [
+        "steward_agi_manifesto",
+        "source_authority_document",
+        "steward_agi_manifesto"
+      ],
+      "terms": [
+        "agi",
+        "document",
+        "manifesto",
+        "source_authority_document",
+        "steward_agi_manifesto"
+      ],
+      "title": "AGI Manifesto"
+    },
+    {
+      "href": "Steward-Operating-Model.md",
+      "kind": "document",
+      "record_id": "document:steward_steward_operating_model",
+      "summary": "source_authority_document document",
+      "tags": [
+        "steward_steward_operating_model",
+        "source_authority_document",
+        "steward_steward_operating_model"
+      ],
+      "terms": [
+        "document",
+        "model",
+        "operating",
+        "source_authority_document",
+        "steward",
+        "steward_steward_operating_model"
+      ],
+      "title": "Steward Operating Model"
+    },
+    {
+      "href": "Protocols.md",
+      "kind": "document",
+      "record_id": "document:steward_protocols",
+      "summary": "source_authority_document document",
+      "tags": [
+        "steward_protocols",
+        "source_authority_document",
+        "steward_protocols"
+      ],
+      "terms": [
+        "document",
+        "protocols",
+        "source_authority_document",
+        "steward_protocols"
+      ],
+      "title": "Protocols"
+    },
+    {
+      "href": "Architecture.md",
+      "kind": "document",
+      "record_id": "document:steward_architecture",
+      "summary": "source_authority_document document",
+      "tags": [
+        "steward_architecture",
+        "source_authority_document",
+        "steward_architecture"
+      ],
+      "terms": [
+        "architecture",
+        "document",
+        "source_authority_document",
+        "steward_architecture"
+      ],
+      "title": "Architecture"
+    },
+    {
+      "href": "Kernel.md",
+      "kind": "document",
+      "record_id": "document:steward_kernel",
+      "summary": "source_authority_document document",
+      "tags": [
+        "steward_kernel",
+        "source_authority_document",
+        "steward_kernel"
+      ],
+      "terms": [
+        "document",
+        "kernel",
+        "source_authority_document",
+        "steward_kernel"
+      ],
+      "title": "Kernel"
     },
     {
       "href": "Git-Federation.md",
@@ -849,6 +1093,107 @@
     {
       "href": "Public-Graph.md",
       "kind": "graph_node",
+      "record_id": "graph-node:document:agent_world_world_constitution",
+      "summary": "public graph node document",
+      "tags": [
+        "document:agent_world_world_constitution",
+        "document"
+      ],
+      "terms": [
+        "constitution",
+        "document",
+        "document:agent_world_world_constitution",
+        "graph",
+        "node",
+        "public",
+        "world"
+      ],
+      "title": "World Constitution"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:agent_world_world_registry",
+      "summary": "public graph node document",
+      "tags": [
+        "document:agent_world_world_registry",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:agent_world_world_registry",
+        "graph",
+        "node",
+        "public",
+        "registry",
+        "world"
+      ],
+      "title": "World Registry"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:agent_world_world_policies",
+      "summary": "public graph node document",
+      "tags": [
+        "document:agent_world_world_policies",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:agent_world_world_policies",
+        "graph",
+        "node",
+        "policies",
+        "public",
+        "world"
+      ],
+      "title": "World Policies"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:agent_world_repo_boundaries",
+      "summary": "public graph node document",
+      "tags": [
+        "document:agent_world_repo_boundaries",
+        "document"
+      ],
+      "terms": [
+        "boundaries",
+        "document",
+        "document:agent_world_repo_boundaries",
+        "graph",
+        "node",
+        "public",
+        "repo"
+      ],
+      "title": "Repo Boundaries"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:agent_world_cross_repo_roadmap",
+      "summary": "public graph node document",
+      "tags": [
+        "document:agent_world_cross_repo_roadmap",
+        "document"
+      ],
+      "terms": [
+        "cross",
+        "document",
+        "document:agent_world_cross_repo_roadmap",
+        "graph",
+        "node",
+        "public",
+        "repo",
+        "roadmap"
+      ],
+      "title": "Cross Repo Roadmap"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
       "record_id": "graph-node:document:steward_authority",
       "summary": "public graph node document",
       "tags": [
@@ -886,6 +1231,162 @@
         "surface"
       ],
       "title": "Steward Canonical Surface"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:steward_readme",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_readme",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:steward_readme",
+        "graph",
+        "here",
+        "node",
+        "public",
+        "start"
+      ],
+      "title": "Start Here"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:steward_index",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_index",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:steward_index",
+        "graph",
+        "index",
+        "node",
+        "public"
+      ],
+      "title": "Index"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:steward_constitution",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_constitution",
+        "document"
+      ],
+      "terms": [
+        "constitution",
+        "document",
+        "document:steward_constitution",
+        "graph",
+        "node",
+        "public"
+      ],
+      "title": "Constitution"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:steward_agi_manifesto",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_agi_manifesto",
+        "document"
+      ],
+      "terms": [
+        "agi",
+        "document",
+        "document:steward_agi_manifesto",
+        "graph",
+        "manifesto",
+        "node",
+        "public"
+      ],
+      "title": "AGI Manifesto"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:steward_steward_operating_model",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_steward_operating_model",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:steward_steward_operating_model",
+        "graph",
+        "model",
+        "node",
+        "operating",
+        "public",
+        "steward"
+      ],
+      "title": "Steward Operating Model"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:steward_protocols",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_protocols",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:steward_protocols",
+        "graph",
+        "node",
+        "protocols",
+        "public"
+      ],
+      "title": "Protocols"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:steward_architecture",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_architecture",
+        "document"
+      ],
+      "terms": [
+        "architecture",
+        "document",
+        "document:steward_architecture",
+        "graph",
+        "node",
+        "public"
+      ],
+      "title": "Architecture"
+    },
+    {
+      "href": "Public-Graph.md",
+      "kind": "graph_node",
+      "record_id": "graph-node:document:steward_kernel",
+      "summary": "public graph node document",
+      "tags": [
+        "document:steward_kernel",
+        "document"
+      ],
+      "terms": [
+        "document",
+        "document:steward_kernel",
+        "graph",
+        "kernel",
+        "node",
+        "public"
+      ],
+      "title": "Kernel"
     },
     {
       "href": "Public-Graph.md",
@@ -1125,10 +1626,10 @@
     "kind_counts": {
       "capability": 7,
       "city": 1,
-      "document": 23,
-      "graph_node": 27
+      "document": 36,
+      "graph_node": 40
     },
-    "record_count": 58
+    "record_count": 84
   },
   "version": 1
 }

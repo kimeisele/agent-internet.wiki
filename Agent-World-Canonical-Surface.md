@@ -1,7 +1,20 @@
 # Agent World Canonical Surface
 
 - Source Repo: `agent-world`
-- Source Export Version: ``
-- Source Bundle SHA: ``
+- Source Export Version: `a89d0e07ef9f`
+- Source Bundle SHA: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
 
-No imported agent-world canonical documents are available yet.
+This page is rendered from imported agent world `canonical_surface` authority artifacts.
+
+## Projected Canonical Documents
+
+- [[World Constitution|World-Constitution]] → `docs/WORLD_CONSTITUTION.md`
+  - The constitutional baseline for world-level governance and boundaries.
+- [[World Registry|World-Registry]] → `config/world_registry.yaml`
+  - The authoritative registry of known cities and their world-scoped standing.
+- [[World Policies|World-Policies]] → `config/world_policies.yaml`
+  - Declared global policy rules that sit above any single city runtime.
+- [[Repo Boundaries|Repo-Boundaries]] → `docs/REPO_BOUNDARIES.md`
+  - The verified responsibility split across steward-protocol, agent-world, agent-city, agent-internet, and steward.
+- [[Cross Repo Roadmap|Cross-Repo-Roadmap]] → `docs/CROSS_REPO_ROADMAP.md`
+  - The migration path for moving world semantics out of city-local contracts and into agent-world.
