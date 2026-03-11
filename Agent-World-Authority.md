@@ -7,7 +7,7 @@
 - Projected From Export: `agent-world/canonical_surface`
 - Source Export Version: `a89d0e07ef9f`
 - Source Export SHA256: `06f6b50b5af677f873867a3ec28a4cc24b6ec4eca7c3eb59c8a064991eead43c`
-- Authority Bundle Source SHA: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
+- Authority Bundle Source SHA: `a89d0e07ef9fa2f727380e5ef2897828b4c16119`
 - Imported Export Count: `4`
 - Declared Source Documents: `5`
 - Public Summary Records: `5`

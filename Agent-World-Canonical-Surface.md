@@ -2,7 +2,7 @@
 
 - Source Repo: `agent-world`
 - Source Export Version: `a89d0e07ef9f`
-- Source Bundle SHA: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
+- Source Bundle SHA: `a89d0e07ef9fa2f727380e5ef2897828b4c16119`
 
 This page is rendered from imported agent world `canonical_surface` authority artifacts.
 
