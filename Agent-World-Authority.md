@@ -3,7 +3,7 @@
 - Source Repo: `agent-world`
 - Repo Role: `normative_source`
 - Publication Binding: `agent-world-public-wiki`
-- Publication Status: `stale`
+- Publication Status: `success`
 - Projected From Export: `agent-world/canonical_surface`
 - Source Export Version: `a89d0e07ef9f`
 - Source Export SHA256: `06f6b50b5af677f873867a3ec28a4cc24b6ec4eca7c3eb59c8a064991eead43c`

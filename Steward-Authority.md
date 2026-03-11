@@ -3,7 +3,7 @@
 - Source Repo: `steward-protocol`
 - Repo Role: `normative_source`
 - Publication Binding: `steward-public-wiki`
-- Publication Status: `stale`
+- Publication Status: `success`
 - Projected From Export: `steward-protocol/canonical_surface`
 - Source Export Version: `bd48a67ceb6b262a4a562b3c451dd899f2a94f64`
 - Source Export SHA256: `4345b71e820c554d3c1817e9cc460aa7c79aba2b9efe3fb1347c9796f21c6e25`
