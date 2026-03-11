@@ -3,7 +3,7 @@
 - Status: `healthy`
 - Rendered Pages: `38`
 - Declared Documents: `36`
-- Shared Pages: `23`
+- Shared Pages: `19`
 - Missing Declared Documents: `0`
 - Missing Shared Pages: `0`
 - Empty Pages: `0`
@@ -110,11 +110,9 @@
     "_Footer.md",
     "_Sidebar.md"
   ],
-  "shared_page_count": 23,
+  "shared_page_count": 19,
   "shared_pages": [
     "Agent-Web.md",
-    "Agent-World-Authority.md",
-    "Agent-World-Canonical-Surface.md",
     "Assistant-Surface.md",
     "Cities.md",
     "Federation-Status.md",
@@ -132,8 +130,6 @@
     "Semantic-Capabilities.md",
     "Semantic-Contracts.md",
     "Services.md",
-    "Steward-Authority.md",
-    "Steward-Canonical-Surface.md",
     "Surface-Integrity.md"
   ],
   "status": "healthy"
