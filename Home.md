@@ -9,12 +9,12 @@
 - Services: `0`
 - Routes: `0`
 - Agent World Projection Status: `success`
-- Agent World Source Export Version: `536e07b2dce3`
+- Agent World Source Export Version: `1c5adac43248`
 - Agent World Canonical Docs: `5`
 - Steward Protocol Projection Status: `success`
-- Steward Protocol Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
+- Steward Protocol Source Export Version: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
 - Steward Protocol Canonical Docs: `8`
 - Steward Projection Status: `success`
-- Steward Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
+- Steward Source Export Version: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
 - Steward Canonical Docs: `8`
 <!-- AGENT_INTERNET_SUMMARY_END -->

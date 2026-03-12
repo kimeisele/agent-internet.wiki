@@ -2,8 +2,8 @@
 
 - Source Repo: `steward-protocol`
 - Source Document ID: `index`
-- Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
-- Source Bundle SHA: `0b42dd77b871dbab4687805569539ec8fd13257f`
+- Source Export Version: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
+- Source Bundle SHA: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
 - Source Path: `INDEX.md`
 - Public Summary: Structured index of the authored documentation set and supporting references.
 
@@ -24,12 +24,12 @@ Quick Start: python -m vibe_core.cli boot
 
 ## ARTHA
 - **[CONSTITUTION.md](Constitution)** — Constitutional governance
-- **[STEWARD.md](Stewardship)** — Protocol specification
+- **[STEWARD.md](Steward-Operating-Model)** — Protocol specification
 - **[CITYMAP.md](https://github.com/kimeisele/steward-protocol/blob/main/CITYMAP.md)** — System architecture
 - **[AGI_MANIFESTO.md](AGI-Manifesto)** — Governed Intelligence philosophy
 
 **Governance:**
-- [docs/governance/AGI_MANIFESTO.md](AGI-Manifesto) — Governed Intelligence philosophy
+- [docs/governance/AGI_MANIFESTO.md](https://github.com/kimeisele/steward-protocol/blob/main/docs/governance/AGI_MANIFESTO.md) — Governed Intelligence philosophy
 - [docs/governance/POLICIES.md](https://github.com/kimeisele/steward-protocol/blob/main/docs/governance/POLICIES.md) — POLICIES
 
 **Philosophy:**
@@ -42,7 +42,7 @@ Quick Start: python -m vibe_core.cli boot
 
 **Architecture:**
 - [docs/architecture/ANALYSIS_REPORT.md](https://github.com/kimeisele/steward-protocol/blob/main/docs/architecture/ANALYSIS_REPORT.md) — ANALYSIS REPORT
-- [docs/architecture/ARCHITECTURE.md](Architecture) — Architecture overview
+- [docs/architecture/ARCHITECTURE.md](docs/architecture/ARCHITECTURE.md) — Architecture overview
 - [docs/architecture/ARCHITECTURE_MAP.md](https://github.com/kimeisele/steward-protocol/blob/main/docs/architecture/ARCHITECTURE_MAP.md) — ARCHITECTURE MAP
 - [docs/architecture/ARCHITECTURE_NEXT.md](https://github.com/kimeisele/steward-protocol/blob/main/docs/architecture/ARCHITECTURE_NEXT.md) — ARCHITECTURE NEXT
 - [docs/architecture/ARCHITECTURE_PROCESS.md](https://github.com/kimeisele/steward-protocol/blob/main/docs/architecture/ARCHITECTURE_PROCESS.md) — ARCHITECTURE PROCESS

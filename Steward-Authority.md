@@ -5,24 +5,33 @@
 - Publication Binding: `steward-public-wiki`
 - Publication Status: `success`
 - Projected From Export: `steward-protocol/canonical_surface`
-- Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
-- Source Export SHA256: `d9dee6313164e8a41e4ae6627dd04e0dc6f451ac2e545cdc6b0db9e089bc0f05`
-- Authority Bundle Source SHA: `0b42dd77b871dbab4687805569539ec8fd13257f`
+- Source Export Version: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
+- Source Export SHA256: `61fe309c3faf17fcc4aa4f96794c9d429b81658f50bf61f31709e7679e689313`
+- Authority Bundle Source SHA: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
 - Imported Export Count: `5`
 - Declared Source Documents: `8`
 - Public Summary Records: `8`
-- Repo Graph Nodes: `9006`
-- Surface Metadata Documents: `15`
+- Repo Graph Nodes: `8`
+- Surface Metadata Documents: `8`
 
 This page is rendered from imported steward source-authority artifacts.
 
+## Public Federation Surface
+
+- Surface Role: `canonical_public_source_authority`
+- Canonical for Public Federation: `True`
+- Publication Model: `github_authority_feed_plus_projected_wiki`
+- Public Channels: `authority_feed_manifest, canonical_surface, public_summary_registry`
+- Authenticated Companion Surfaces: `lotus_operator_plane, authenticated_steward_bridge`
+- Consumer Guidance: Treat this authority feed and its projected wiki pages as public federation truth; authenticated control planes are companion operator surfaces.
+
 ## Imported Authority Exports
 
-- `canonical_surface` → `.authority-exports/canonical-surface.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
-- `public_summary_registry` → `.authority-exports/public-summary-registry.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
-- `repo_graph` → `.authority-exports/repo-graph.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
-- `source_surface_registry` → `.authority-exports/source-surface-registry.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
-- `surface_metadata` → `.authority-exports/surface-metadata.json` (`0b42dd77b871dbab4687805569539ec8fd13257f`)
+- `canonical_surface` → `.authority-exports/canonical-surface.json` (`6701261b40cebdb1c3d2464ddb3571a22b72dfdd`)
+- `public_summary_registry` → `.authority-exports/public-summary-registry.json` (`6701261b40cebdb1c3d2464ddb3571a22b72dfdd`)
+- `repo_graph` → `.authority-exports/repo-graph.json` (`6701261b40cebdb1c3d2464ddb3571a22b72dfdd`)
+- `source_surface_registry` → `.authority-exports/source-surface-registry.json` (`6701261b40cebdb1c3d2464ddb3571a22b72dfdd`)
+- `surface_metadata` → `.authority-exports/surface-metadata.json` (`6701261b40cebdb1c3d2464ddb3571a22b72dfdd`)
 
 ## Public Summaries
 

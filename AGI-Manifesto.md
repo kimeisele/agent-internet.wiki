@@ -2,8 +2,8 @@
 
 - Source Repo: `steward-protocol`
 - Source Document ID: `agi_manifesto`
-- Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
-- Source Bundle SHA: `0b42dd77b871dbab4687805569539ec8fd13257f`
+- Source Export Version: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
+- Source Bundle SHA: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
 - Source Path: `AGI_MANIFESTO.md`
 - Public Summary: Doctrinal statement describing the governed-intelligence philosophy behind the system.
 

@@ -1,7 +1,9 @@
 # Steward Canonical Surface
 - Source Repo: `steward-protocol`
-- Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
-- Source Bundle SHA: `0b42dd77b871dbab4687805569539ec8fd13257f`
+- Source Export Version: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
+- Source Bundle SHA: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
+- Canonical for Public Federation: `True`
+- Publication Model: `github_authority_feed_plus_projected_wiki`
 
 This page is rendered from imported steward `canonical_surface` authority artifacts.
 
