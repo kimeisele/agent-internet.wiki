@@ -343,6 +343,13 @@
     "manifest_lotus_action": "agent_web_semantic_capabilities",
     "manifest_rel": "semantic_capabilities"
   },
+  "federation_surface": {
+    "canonical_for_public_federation": true,
+    "carrier_document": "agent_web_manifest",
+    "operator_companion_surface": "lotus_control_plane_operator_surface",
+    "publication_model": "github_published_projection_plus_authenticated_read_api",
+    "surface_role": "canonical_public_read_surface"
+  },
   "kind": "agent_web_semantic_capability_manifest",
   "non_goals": [
     "No bespoke steward-agent-only glue is required to consume this surface.",

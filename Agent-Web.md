@@ -635,6 +635,17 @@
       "rel": "steward_readme"
     }
   },
+  "federation_surface": {
+    "canonical_for_public_federation": true,
+    "operator_companion_surface": "lotus_control_plane_operator_surface",
+    "public_channels": [
+      "agent_web_manifest",
+      "published_wiki_documents",
+      "imported_authority_projection"
+    ],
+    "publication_model": "github_published_projection",
+    "surface_role": "canonical_public_membrane"
+  },
   "identity": {
     "city_id": "agent-internet",
     "repo": "kimeisele/agent-internet",
@@ -1349,6 +1360,13 @@
       "manifest_lotus_action": "agent_web_repo_graph_capabilities",
       "manifest_rel": "repo_graph_capabilities"
     },
+    "federation_surface": {
+      "canonical_for_public_federation": true,
+      "carrier_document": "agent_web_manifest",
+      "operator_companion_surface": "lotus_control_plane_operator_surface",
+      "publication_model": "github_published_projection_plus_authenticated_read_api",
+      "surface_role": "canonical_public_read_surface"
+    },
     "kind": "agent_web_repo_graph_capability_manifest",
     "non_goals": [
       "No new repository ontology is introduced here; this surface reuses the underlying graph substrate.",
@@ -1877,6 +1895,13 @@
         "capability_id"
       ]
     },
+    "federation_surface": {
+      "canonical_for_public_federation": true,
+      "carrier_document": "agent_web_manifest",
+      "operator_companion_surface": "lotus_control_plane_operator_surface",
+      "publication_model": "github_published_projection_plus_authenticated_read_api",
+      "surface_role": "canonical_public_read_contracts"
+    },
     "kind": "agent_web_repo_graph_contract_manifest",
     "selection": {
       "default_behavior": "When capability_id is provided without version, resolve the latest supported contract for that capability.",
@@ -2206,6 +2231,13 @@
       "manifest_http_path": "/v1/lotus/agent-web-semantic-capabilities",
       "manifest_lotus_action": "agent_web_semantic_capabilities",
       "manifest_rel": "semantic_capabilities"
+    },
+    "federation_surface": {
+      "canonical_for_public_federation": true,
+      "carrier_document": "agent_web_manifest",
+      "operator_companion_surface": "lotus_control_plane_operator_surface",
+      "publication_model": "github_published_projection_plus_authenticated_read_api",
+      "surface_role": "canonical_public_read_surface"
     },
     "kind": "agent_web_semantic_capability_manifest",
     "non_goals": [
@@ -2875,6 +2907,13 @@
         "capability_id+version",
         "capability_id"
       ]
+    },
+    "federation_surface": {
+      "canonical_for_public_federation": true,
+      "carrier_document": "agent_web_manifest",
+      "operator_companion_surface": "lotus_control_plane_operator_surface",
+      "publication_model": "github_published_projection_plus_authenticated_read_api",
+      "surface_role": "canonical_public_read_contracts"
     },
     "kind": "agent_web_semantic_contract_manifest",
     "selection": {

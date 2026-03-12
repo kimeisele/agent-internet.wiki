@@ -534,6 +534,13 @@
       "capability_id"
     ]
   },
+  "federation_surface": {
+    "canonical_for_public_federation": true,
+    "carrier_document": "agent_web_manifest",
+    "operator_companion_surface": "lotus_control_plane_operator_surface",
+    "publication_model": "github_published_projection_plus_authenticated_read_api",
+    "surface_role": "canonical_public_read_contracts"
+  },
   "kind": "agent_web_repo_graph_contract_manifest",
   "selection": {
     "default_behavior": "When capability_id is provided without version, resolve the latest supported contract for that capability.",
