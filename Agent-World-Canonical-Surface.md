@@ -1,5 +1,4 @@
 # Agent World Canonical Surface
-
 - Source Repo: `agent-world`
 - Source Export Version: `536e07b2dce3`
 - Source Bundle SHA: `536e07b2dce3342ade99eaf03d4184388e92a2e5`

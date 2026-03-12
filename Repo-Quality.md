@@ -2,7 +2,7 @@
 
 - Status: `instrumented`
 - Branch: `main`
-- Source SHA: `717aa729a2bb725128f580c2fd83f5c15db695ed`
+- Source SHA: `003b4bbaf0b10cff64516f8169de5b4aea2702a8`
 - Tracked Files: `145`
 - Python Files: `125`
 - Package Files: `67`
@@ -24,7 +24,7 @@
   "markdown_file_count": 15,
   "package_python_file_count": 67,
   "python_file_count": 125,
-  "source_sha": "717aa729a2bb725128f580c2fd83f5c15db695ed",
+  "source_sha": "003b4bbaf0b10cff64516f8169de5b4aea2702a8",
   "status": "instrumented",
   "test_file_count": 56,
   "tracked_file_count": 145,

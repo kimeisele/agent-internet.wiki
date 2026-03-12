@@ -1,5 +1,4 @@
 # Steward Canonical Surface
-
 - Source Repo: `steward-protocol`
 - Source Export Version: `0b42dd77b871dbab4687805569539ec8fd13257f`
 - Source Bundle SHA: `0b42dd77b871dbab4687805569539ec8fd13257f`
