@@ -2,8 +2,8 @@
 
 - Source Repo: `steward-protocol`
 - Source Document ID: `readme`
-- Source Export Version: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
-- Source Bundle SHA: `6701261b40cebdb1c3d2464ddb3571a22b72dfdd`
+- Source Export Version: `249ce071715a2cbf1d1fd16702168b4ce639d174`
+- Source Bundle SHA: `249ce071715a2cbf1d1fd16702168b4ce639d174`
 - Source Path: `README.md`
 - Public Summary: Public entry point for installation, quick start, and repository orientation.
 
